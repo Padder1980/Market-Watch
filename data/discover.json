@@ -1,31 +1,31 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "entries": [
   {
    "id": "bitcoin",
    "symbol": "BTC",
    "name": "Bitcoin",
-   "price": 43835.859582842924,
+   "price": 44848.583139984155,
    "currency": "USD",
-   "move1": -0.04100690721308364,
-   "move30": -0.3287547514293191,
+   "move1": 0.013475741539292319,
+   "move30": -0.308328502428325,
    "rating": {
     "id": "bitcoin",
     "symbol": "BITCOIN",
     "name": "Bitcoin",
     "kind": "crypto",
     "stars": 1,
-    "composite": 29.370722449730955,
+    "composite": 19.289007187368295,
     "trend": {
-     "score": 12.993351899975966,
+     "score": 11.476928786645448,
      "confidence": 1,
      "reasons": [
-      "Price is 30.4% below its 50-day average.",
+      "Price is 27.9% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -47.3%.",
-      "Six-month return -31.0%.",
+      "Three-month return -45.0%.",
+      "Six-month return -29.3%.",
       "The underlying direction over six months is down.",
-      "49.4% below its 12-month high."
+      "48.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -43,26 +43,27 @@
      ]
     },
     "network": {
-     "score": 56.65401159804892,
-     "confidence": 0.3333333333333333,
+     "score": 28.24691177763204,
+     "confidence": 0.6666666666666666,
      "reasons": [
-      "Network hash rate +7.0% over the last 120 days — miners are still committing hardware to it.",
+      "Network hash rate +6.9% over the last 120 days — miners are still committing hardware to it.",
+      "Daily transactions -18.9% over the last 120 days.",
       "Only part of the on-chain picture was available.",
       "Network activity describes how the chain is being used. It is not a price forecast, and a busy chain has been cheap before."
      ]
     },
     "flows": {
-     "score": 26.11004246130839,
-     "confidence": 0.875,
+     "score": 22.60126280035292,
+     "confidence": 0.8833333333333333,
      "reasons": [
-      "US spot Bitcoin ETFs shed $601m over the last trading week — about 1.0× the typical week's move since launch.",
-      "US spot Bitcoin ETFs shed $5.2bn over the last trading month — about 1.9× the typical month's move since launch.",
+      "US spot Bitcoin ETFs shed $939m over the last trading week — about 1.4× the typical week's move since launch.",
+      "US spot Bitcoin ETFs shed $5.1bn over the last trading month — about 1.9× the typical month's move since launch.",
       "Flows describe money that has already moved. They are not a price forecast, and heavy inflows have arrived near tops before."
      ]
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.40955847131105566,
+     "annualisedVol": 0.40898130884055417,
      "maxDrawdown": 0.5558004506435578,
      "worstDay": 0.14220305093534236,
      "reasons": [
@@ -74,34 +75,34 @@
     "caveats": [],
     "missing": []
    },
-   "deltaComposite": -1.940438058723302,
+   "deltaComposite": -10.08171526236266,
    "isNew": false
   },
   {
    "id": "ethereum",
    "symbol": "ETH",
    "name": "Ethereum",
-   "price": 1366.1446119831744,
+   "price": 1389.2265282640149,
    "currency": "USD",
-   "move1": -0.01263137245673196,
-   "move30": -0.25531474233224805,
+   "move1": 0.007177380410152923,
+   "move30": -0.23645716167450737,
    "rating": {
     "id": "ethereum",
     "symbol": "ETHEREUM",
     "name": "Ethereum",
     "kind": "crypto",
     "stars": 1,
-    "composite": 18.47348609700558,
+    "composite": 17.78445087139441,
     "trend": {
-     "score": 9.815951159526318,
+     "score": 9.048031370104878,
      "confidence": 1,
      "reasons": [
-      "Price is 24.9% below its 50-day average.",
+      "Price is 22.8% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -45.3%.",
-      "Six-month return -27.4%.",
+      "Three-month return -42.6%.",
+      "Six-month return -26.0%.",
       "The underlying direction over six months is down.",
-      "50.8% below its 12-month high."
+      "49.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -126,17 +127,17 @@
      ]
     },
     "flows": {
-     "score": 34.05704898446825,
+     "score": 33.510005973715565,
      "confidence": 1,
      "reasons": [
-      "US spot Bitcoin ETFs shed $10m over the last trading week — about 0.1× the typical week's move since launch.",
-      "US spot Bitcoin ETFs shed $1.0bn over the last trading month — about 1.9× the typical month's move since launch.",
+      "US spot Bitcoin ETFs shed $28m over the last trading week — about 0.2× the typical week's move since launch.",
+      "US spot Bitcoin ETFs shed $986m over the last trading month — about 1.8× the typical month's move since launch.",
       "Flows describe money that has already moved. They are not a price forecast, and heavy inflows have arrived near tops before."
      ]
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.5111844883512301,
+     "annualisedVol": 0.5100069668881327,
      "maxDrawdown": 0.6036440703948862,
      "worstDay": 0.14906408401127258,
      "reasons": [
@@ -152,34 +153,34 @@
      "on-chain network activity"
     ]
    },
-   "deltaComposite": -0.6291815948419455,
+   "deltaComposite": -0.6890352256111711,
    "isNew": false
   },
   {
    "id": "binancecoin",
    "symbol": "BNB",
    "name": "BNB",
-   "price": 426.92407369656877,
+   "price": 433.4059683701457,
    "currency": "USD",
-   "move1": -0.0183159561472076,
-   "move30": -0.2841566745950448,
+   "move1": 0.007162577425988692,
+   "move30": -0.26640827681049495,
    "rating": {
     "id": "binancecoin",
     "symbol": "BINANCECOIN",
     "name": "Binancecoin",
     "kind": "crypto",
     "stars": 1,
-    "composite": 12.946194042825576,
+    "composite": 11.5380816979852,
     "trend": {
-     "score": 12.946194042825576,
+     "score": 11.5380816979852,
      "confidence": 1,
      "reasons": [
-      "Price is 26.6% below its 50-day average.",
+      "Price is 24.7% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -42.4%.",
-      "Six-month return -30.7%.",
+      "Three-month return -40.6%.",
+      "Six-month return -28.9%.",
       "The underlying direction over six months is down.",
-      "46.6% below its 12-month high."
+      "45.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -212,7 +213,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.41141407373027566,
+     "annualisedVol": 0.41025118859273396,
      "maxDrawdown": 0.5517963383533235,
      "worstDay": 0.17296925334319113,
      "reasons": [
@@ -229,34 +230,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -2.2480710083029063,
+   "deltaComposite": -1.4081123448403758,
    "isNew": false
   },
   {
    "id": "ripple",
    "symbol": "XRP",
    "name": "XRP",
-   "price": 0.7364049948424481,
+   "price": 0.7406687780433668,
    "currency": "USD",
-   "move1": -0.012262423078943763,
-   "move30": -0.24397833855781925,
+   "move1": -0.0002170573900739381,
+   "move30": -0.22409383807266015,
    "rating": {
     "id": "ripple",
     "symbol": "RIPPLE",
     "name": "Ripple",
     "kind": "crypto",
     "stars": 1,
-    "composite": 9.742485910667943,
+    "composite": 8.99808209245637,
     "trend": {
-     "score": 9.742485910667941,
+     "score": 8.99808209245637,
      "confidence": 1,
      "reasons": [
-      "Price is 25.4% below its 50-day average.",
+      "Price is 24.1% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -46.1%.",
-      "Six-month return -27.9%.",
+      "Three-month return -44.3%.",
+      "Six-month return -26.3%.",
       "The underlying direction over six months is down.",
-      "53.1% below its 12-month high."
+      "52.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -289,7 +290,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.5390006994132415,
+     "annualisedVol": 0.5382631276932613,
      "maxDrawdown": 0.6879899167908374,
      "worstDay": 0.20062750398935336,
      "reasons": [
@@ -306,34 +307,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -1.4820318228091018,
+   "deltaComposite": -0.7444038182115733,
    "isNew": false
   },
   {
    "id": "solana",
    "symbol": "SOL",
    "name": "Solana",
-   "price": 55.22511484519275,
+   "price": 55.10519779130931,
    "currency": "USD",
-   "move1": -0.011199366121627974,
-   "move30": -0.2404681703188256,
+   "move1": 0.004760813036248646,
+   "move30": -0.2295003727774837,
    "rating": {
     "id": "solana",
     "symbol": "SOLANA",
     "name": "Solana",
     "kind": "crypto",
     "stars": 1,
-    "composite": 12.518355029552534,
+    "composite": 11.518289631155305,
     "trend": {
-     "score": 12.518355029552534,
+     "score": 11.518289631155305,
      "confidence": 1,
      "reasons": [
-      "Price is 26.5% below its 50-day average.",
+      "Price is 25.8% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -48.3%.",
-      "Six-month return -27.5%.",
+      "Three-month return -47.1%.",
+      "Six-month return -27.1%.",
       "The underlying direction over six months is down.",
-      "54.8% below its 12-month high."
+      "54.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -366,12 +367,12 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.5344425686531421,
-     "maxDrawdown": 0.6230645476116214,
+     "annualisedVol": 0.5332868164251487,
+     "maxDrawdown": 0.6256651718429354,
      "worstDay": 0.16358920102529695,
      "reasons": [
       "Annualised volatility 53%.",
-      "Fell 62% from a peak at its worst point in this window.",
+      "Fell 63% from a peak at its worst point in this window.",
       "Worst single day -16.4%."
      ]
     },
@@ -383,34 +384,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -1.1751061245325367,
+   "deltaComposite": -1.0000653983972292,
    "isNew": false
   },
   {
    "id": "figure-heloc",
    "symbol": "FIGR_HELOC",
    "name": "Figure Heloc",
-   "price": 1.0047519480271432,
+   "price": 1.0041365820545556,
    "currency": "USD",
-   "move1": 0.002132738328913142,
-   "move30": -0.05661519057464026,
+   "move1": -0.037274170584389976,
+   "move30": -0.04139750733188452,
    "rating": {
     "id": "figure-heloc",
     "symbol": "FIGURE-HELOC",
     "name": "Figure Heloc",
     "kind": "crypto",
     "stars": 1,
-    "composite": 32.311739296932714,
+    "composite": 32.047446262147176,
     "trend": {
-     "score": 32.311739296932714,
+     "score": 32.047446262147176,
      "confidence": 1,
      "reasons": [
-      "Price is 2.8% below its 50-day average.",
+      "Price is 2.9% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -2.0%.",
-      "Six-month return -2.7%.",
+      "Three-month return -3.4%.",
+      "Six-month return -1.4%.",
       "Rising overall, but the path is erratic (R² 0.07) — a less reliable trend.",
-      "6.6% below its 12-month high."
+      "6.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -443,7 +444,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.3079861611005738,
+     "annualisedVol": 0.31048025822831543,
      "maxDrawdown": 0.06925562982505051,
      "worstDay": 0.06091692875908461,
      "reasons": [
@@ -460,34 +461,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 0.7472725387161532,
+   "deltaComposite": -0.26429303478553834,
    "isNew": false
   },
   {
    "id": "tron",
    "symbol": "TRX",
    "name": "TRON",
-   "price": 0.2814652167115394,
+   "price": 0.2794229013117758,
    "currency": "USD",
-   "move1": 0.011311535475567291,
-   "move30": -0.07777324383883932,
+   "move1": 0.0016501200846341657,
+   "move30": -0.0838402807006905,
    "rating": {
     "id": "tron",
     "symbol": "TRON",
     "name": "Tron",
     "kind": "crypto",
     "stars": 1,
-    "composite": 17.74968873356223,
+    "composite": 15.917547785683785,
     "trend": {
-     "score": 17.74968873356223,
+     "score": 15.917547785683785,
      "confidence": 1,
      "reasons": [
-      "Price is 6.4% below its 50-day average.",
+      "Price is 6.8% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -14.0%.",
-      "Six-month return -16.0%.",
+      "Three-month return -15.9%.",
+      "Six-month return -16.8%.",
       "The underlying direction over six months is down.",
-      "25.0% below its 12-month high."
+      "25.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -520,7 +521,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.22577522169078182,
+     "annualisedVol": 0.22558115869143527,
      "maxDrawdown": 0.32042707080261834,
      "worstDay": 0.07843667094170448,
      "reasons": [
@@ -537,34 +538,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 0.8059650131286844,
+   "deltaComposite": -1.832140947878445,
    "isNew": false
   },
   {
    "id": "hyperliquid",
    "symbol": "HYPE",
    "name": "Hyperliquid",
-   "price": 63.34055074792835,
+   "price": 66.51899351707577,
    "currency": "USD",
-   "move1": 0.0397446323322308,
-   "move30": -0.07017857416742368,
+   "move1": 0.07253794672958791,
+   "move30": -0.0468240009885873,
    "rating": {
     "id": "hyperliquid",
     "symbol": "HYPERLIQUID",
     "name": "Hyperliquid",
     "kind": "crypto",
     "stars": 2,
-    "composite": 39.27815917077623,
+    "composite": 43.36533777680097,
     "trend": {
-     "score": 39.27815917077623,
+     "score": 43.36533777680097,
      "confidence": 1,
      "reasons": [
-      "Price is 8.6% below its 50-day average.",
+      "Price is 3.6% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -22.3%.",
-      "Six-month return +16.3%.",
+      "Three-month return -17.7%.",
+      "Six-month return +18.7%.",
       "The underlying direction over six months is down.",
-      "34.8% below its 12-month high."
+      "31.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -597,11 +598,11 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.7254150149933899,
+     "annualisedVol": 0.7229583044029033,
      "maxDrawdown": 0.4054514630735049,
      "worstDay": 0.13606907049668338,
      "reasons": [
-      "Annualised volatility 73%.",
+      "Annualised volatility 72%.",
       "Fell 41% from a peak at its worst point in this window.",
       "Worst single day -13.6%."
      ]
@@ -614,34 +615,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 2.515786650945415,
+   "deltaComposite": 4.087178606024743,
    "isNew": false
   },
   {
    "id": "zcash",
    "symbol": "ZEC",
    "name": "Zcash",
-   "price": 607.9263288946944,
+   "price": 656.413666284111,
    "currency": "USD",
-   "move1": -0.03922632755695665,
-   "move30": -0.3359835088990005,
+   "move1": 0.06448760800694697,
+   "move30": -0.2739936727268545,
    "rating": {
     "id": "zcash",
     "symbol": "ZCASH",
     "name": "Zcash",
     "kind": "crypto",
     "stars": 3,
-    "composite": 54.11902423582198,
+    "composite": 56.0073124754691,
     "trend": {
-     "score": 54.11902423582198,
+     "score": 56.0073124754691,
      "confidence": 1,
      "reasons": [
-      "Price is 34.9% below its 50-day average.",
+      "Price is 28.8% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -50.1%.",
-      "Six-month return +26.5%.",
+      "Three-month return -42.8%.",
+      "Six-month return +34.0%.",
       "The underlying direction over six months is down.",
-      "63.2% below its 12-month high."
+      "60.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -674,7 +675,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 1.0736293763374,
+     "annualisedVol": 1.0728995562038555,
      "maxDrawdown": 0.6351393431489265,
      "worstDay": 0.26050793792691473,
      "reasons": [
@@ -691,34 +692,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 20.872010792460713,
+   "deltaComposite": 1.8882882396471175,
    "isNew": false
   },
   {
    "id": "leo-token",
    "symbol": "LEO",
    "name": "LEO Token",
-   "price": 9.507948745884201,
+   "price": 9.146572740364013,
    "currency": "USD",
-   "move1": -0.010600115225322004,
-   "move30": 0.036946718729312655,
+   "move1": -0.034784774301060306,
+   "move30": -0.0013373298897102481,
    "rating": {
     "id": "leo-token",
     "symbol": "LEO-TOKEN",
     "name": "Leo Token",
     "kind": "crypto",
     "stars": 3,
-    "composite": 59.830912302000854,
+    "composite": 54.487147898226155,
     "trend": {
-     "score": 59.830912302000854,
+     "score": 54.487147898226155,
      "confidence": 1,
      "reasons": [
-      "Price is 2.9% above its 50-day average.",
+      "Price is 1.0% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +6.7%.",
-      "Six-month return +1.0%.",
+      "Three-month return +1.5%.",
+      "Six-month return +0.8%.",
       "The underlying direction over six months is down.",
-      "9.2% below its 12-month high."
+      "12.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -751,11 +752,11 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.4405451551052621,
+     "annualisedVol": 0.39470236199764863,
      "maxDrawdown": 0.29032154415511235,
      "worstDay": 0.22996738123289517,
      "reasons": [
-      "Annualised volatility 44%.",
+      "Annualised volatility 39%.",
       "Fell 29% from a peak at its worst point in this window.",
       "Worst single day -23.0%."
      ]
@@ -768,33 +769,33 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 1.3331534782514964,
+   "deltaComposite": -5.343764403774699,
    "isNew": false
   },
   {
    "id": "usds",
    "symbol": "USDS",
    "name": "USDS",
-   "price": 0.9999706013290626,
+   "price": 1.000175293808167,
    "currency": "USD",
-   "move1": 0.00003278560429254007,
-   "move30": 0.00021363886645775487,
+   "move1": 0.00007263107641497513,
+   "move30": 0.0003322398529690407,
    "rating": {
     "id": "usds",
     "symbol": "USDS",
     "name": "Usds",
     "kind": "crypto",
     "stars": 1,
-    "composite": 35.50172912060586,
+    "composite": 35.544438990925286,
     "trend": {
-     "score": 35.50172912060586,
+     "score": 35.544438990925286,
      "confidence": 1,
      "reasons": [
       "Price is 0.0% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -0.0%.",
+      "Three-month return +0.0%.",
       "Six-month return +0.0%.",
-      "Rising overall, but the path is erratic (R² 0.02) — a less reliable trend.",
+      "Rising overall, but the path is erratic (R² 0.03) — a less reliable trend.",
       "Sitting at its 12-month high."
      ]
     },
@@ -828,7 +829,7 @@
     },
     "risk": {
      "band": "low",
-     "annualisedVol": 0.0057525404405640145,
+     "annualisedVol": 0.005748687768298271,
      "maxDrawdown": 0.004331303984448254,
      "worstDay": 0.0029602783145896705,
      "reasons": [
@@ -845,34 +846,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 0.0123645798405434,
+   "deltaComposite": 0.04270987031942752,
    "isNew": false
   },
   {
    "id": "dogecoin",
    "symbol": "DOGE",
    "name": "Dogecoin",
-   "price": 0.04366122856478214,
+   "price": 0.04461886884132427,
    "currency": "USD",
-   "move1": -0.04594596519852279,
-   "move30": -0.27059843509413495,
+   "move1": 0.011193816182754723,
+   "move30": -0.24245577253501815,
    "rating": {
     "id": "dogecoin",
     "symbol": "DOGECOIN",
     "name": "Dogecoin",
     "kind": "crypto",
     "stars": 1,
-    "composite": 6.101769419876122,
+    "composite": 5.256867246941683,
     "trend": {
-     "score": 6.101769419876122,
+     "score": 5.256867246941683,
      "confidence": 1,
      "reasons": [
-      "Price is 27.7% below its 50-day average.",
+      "Price is 25.3% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -48.2%.",
-      "Six-month return -39.2%.",
+      "Three-month return -45.5%.",
+      "Six-month return -35.9%.",
       "The underlying direction over six months is down.",
-      "62.1% below its 12-month high."
+      "61.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -905,8 +906,8 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.5585915670074385,
-     "maxDrawdown": 0.7123594138339838,
+     "annualisedVol": 0.557235854901588,
+     "maxDrawdown": 0.7093044630529243,
      "worstDay": 0.16817822650834802,
      "reasons": [
       "Annualised volatility 56%.",
@@ -922,34 +923,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -0.7570179953813305,
+   "deltaComposite": -0.8449021729344395,
    "isNew": false
   },
   {
    "id": "monero",
    "symbol": "XMR",
    "name": "Monero",
-   "price": 354.29123662142774,
+   "price": 357.6399158405351,
    "currency": "USD",
-   "move1": 0.0025209439129623146,
-   "move30": -0.28989432546822513,
+   "move1": 0.02114113945192142,
+   "move30": -0.2755324273360079,
    "rating": {
     "id": "monero",
     "symbol": "MONERO",
     "name": "Monero",
     "kind": "crypto",
     "stars": 2,
-    "composite": 43.84020832299831,
+    "composite": 41.992643722374936,
     "trend": {
-     "score": 43.84020832299831,
+     "score": 41.992643722374936,
      "confidence": 1,
      "reasons": [
-      "Price is 25.6% below its 50-day average.",
+      "Price is 24.1% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -35.4%.",
-      "Six-month return -6.1%.",
+      "Three-month return -35.0%.",
+      "Six-month return -8.9%.",
       "The underlying direction over six months is down.",
-      "44.6% below its 12-month high."
+      "44.1% below its 12-month high."
      ]
     },
     "analyst": {
@@ -982,7 +983,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.7444736082551989,
+     "annualisedVol": 0.7444060744948213,
      "maxDrawdown": 0.6527175644087723,
      "worstDay": 0.23203240691575133,
      "reasons": [
@@ -999,34 +1000,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": 0.38603273432285334,
+   "deltaComposite": -1.8475646006233717,
    "isNew": false
   },
   {
    "id": "whitebit",
    "symbol": "WBT",
    "name": "WhiteBIT Coin",
-   "price": 45.5069711418331,
+   "price": 46.344973212638756,
    "currency": "USD",
-   "move1": -0.03301035245564665,
-   "move30": -0.2803997060393143,
+   "move1": 0.010778491930064416,
+   "move30": -0.26044187415551334,
    "rating": {
     "id": "whitebit",
     "symbol": "WHITEBIT",
     "name": "Whitebit",
     "kind": "crypto",
     "stars": 1,
-    "composite": 25.95585364191652,
+    "composite": 24.276701622968982,
     "trend": {
-     "score": 25.95585364191652,
+     "score": 24.276701622968982,
      "confidence": 1,
      "reasons": [
-      "Price is 26.4% below its 50-day average.",
+      "Price is 24.3% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -44.2%.",
-      "Six-month return -17.3%.",
+      "Three-month return -42.0%.",
+      "Six-month return -15.6%.",
       "The underlying direction over six months is down.",
-      "47.8% below its 12-month high."
+      "46.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1059,7 +1060,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.4380690280754732,
+     "annualisedVol": 0.437822730587098,
      "maxDrawdown": 0.48743796644857695,
      "worstDay": 0.13517204570820118,
      "reasons": [
@@ -1076,34 +1077,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -2.3643267718286616,
+   "deltaComposite": -1.679152018947537,
    "isNew": false
   },
   {
    "id": "chainlink",
    "symbol": "LINK",
    "name": "Chainlink",
-   "price": 6.942356770958682,
+   "price": 7.0618495635154845,
    "currency": "USD",
-   "move1": 0.008072165518453467,
-   "move30": -0.25279187707525463,
+   "move1": 0.020290636173794008,
+   "move30": -0.2269268519105797,
    "rating": {
     "id": "chainlink",
     "symbol": "CHAINLINK",
     "name": "Chainlink",
     "kind": "crypto",
     "stars": 1,
-    "composite": 19.14747251839711,
+    "composite": 17.640107462105117,
     "trend": {
-     "score": 19.14747251839711,
+     "score": 17.640107462105117,
      "confidence": 1,
      "reasons": [
-      "Price is 25.0% below its 50-day average.",
+      "Price is 23.0% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -46.1%.",
-      "Six-month return -20.8%.",
+      "Three-month return -43.2%.",
+      "Six-month return -18.5%.",
       "The underlying direction over six months is down.",
-      "55.0% below its 12-month high."
+      "54.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1136,11 +1137,11 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.5451953627302608,
+     "annualisedVol": 0.5437721053925255,
      "maxDrawdown": 0.5539655379836165,
      "worstDay": 0.14479245082921333,
      "reasons": [
-      "Annualised volatility 55%.",
+      "Annualised volatility 54%.",
       "Fell 55% from a peak at its worst point in this window.",
       "Worst single day -14.5%."
      ]
@@ -1153,34 +1154,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -3.1983516925718796,
+   "deltaComposite": -1.5073650562919916,
    "isNew": false
   },
   {
    "id": "cardano",
    "symbol": "ADA",
    "name": "Cardano",
-   "price": 0.12016420267322898,
+   "price": 0.12098707331279705,
    "currency": "USD",
-   "move1": 0.021143183869443805,
-   "move30": -0.22644806894072578,
+   "move1": 0.011809042804908687,
+   "move30": -0.2093204032528171,
    "rating": {
     "id": "cardano",
     "symbol": "CARDANO",
     "name": "Cardano",
     "kind": "crypto",
     "stars": 1,
-    "composite": 9.597956890187197,
+    "composite": 8.831742334106906,
     "trend": {
-     "score": 9.597956890187197,
+     "score": 8.831742334106906,
      "confidence": 1,
      "reasons": [
-      "Price is 22.9% below its 50-day average.",
+      "Price is 21.5% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -49.0%.",
-      "Six-month return -35.7%.",
+      "Three-month return -47.4%.",
+      "Six-month return -33.7%.",
       "The underlying direction over six months is down.",
-      "57.5% below its 12-month high."
+      "57.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1213,7 +1214,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.618922504503078,
+     "annualisedVol": 0.6176852780348893,
      "maxDrawdown": 0.7219103285385806,
      "worstDay": 0.14318164158107083,
      "reasons": [
@@ -1230,34 +1231,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -0.7190643552048197,
+   "deltaComposite": -0.7662145560802909,
    "isNew": false
   },
   {
    "id": "stellar",
    "symbol": "XLM",
    "name": "Stellar",
-   "price": 0.11553450240730394,
+   "price": 0.11435160444381302,
    "currency": "USD",
-   "move1": -0.028398160834177677,
-   "move30": -0.18351994132029725,
+   "move1": -0.01869801149302386,
+   "move30": -0.16982082390591124,
    "rating": {
     "id": "stellar",
     "symbol": "STELLAR",
     "name": "Stellar",
     "kind": "crypto",
     "stars": 1,
-    "composite": 7.997736004729066,
+    "composite": 7.343056549369969,
     "trend": {
-     "score": 7.997736004729066,
+     "score": 7.343056549369969,
      "confidence": 1,
      "reasons": [
-      "Price is 15.7% below its 50-day average.",
+      "Price is 15.9% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -39.3%.",
-      "Six-month return -28.7%.",
+      "Three-month return -37.3%.",
+      "Six-month return -28.2%.",
       "The underlying direction over six months is down.",
-      "55.6% below its 12-month high."
+      "56.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1290,7 +1291,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.6431048311605114,
+     "annualisedVol": 0.6421593805342292,
      "maxDrawdown": 0.6018034772486287,
      "worstDay": 0.14050213293028335,
      "reasons": [
@@ -1307,34 +1308,34 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -1.1237026256811875,
+   "deltaComposite": -0.6546794553590969,
    "isNew": false
   },
   {
    "id": "bitcoin-cash",
    "symbol": "BCH",
    "name": "Bitcoin Cash",
-   "price": 179.53004184938465,
+   "price": 179.08871957359267,
    "currency": "USD",
-   "move1": -0.010435509347782368,
-   "move30": -0.14802934537717782,
+   "move1": 0.00048551925131046225,
+   "move30": -0.14074853114435615,
    "rating": {
     "id": "bitcoin-cash",
     "symbol": "BITCOIN-CASH",
     "name": "Bitcoin Cash",
     "kind": "crypto",
     "stars": 1,
-    "composite": 24.18515817442823,
+    "composite": 22.745026105640743,
     "trend": {
-     "score": 24.18515817442823,
+     "score": 22.745026105640743,
      "confidence": 1,
      "reasons": [
-      "Price is 18.6% below its 50-day average.",
+      "Price is 17.9% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -34.5%.",
-      "Six-month return -16.0%.",
+      "Three-month return -33.3%.",
+      "Six-month return -15.7%.",
       "The underlying direction over six months is down.",
-      "61.5% below its 12-month high."
+      "61.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1367,7 +1368,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.6375661572038898,
+     "annualisedVol": 0.6375962503393062,
      "maxDrawdown": 0.7590314725165219,
      "worstDay": 0.1690216670661585,
      "reasons": [
@@ -1384,7 +1385,7 @@
      "institutional flows"
     ]
    },
-   "deltaComposite": -1.5233960705585794,
+   "deltaComposite": -1.440132068787488,
    "isNew": false
   }
  ]
