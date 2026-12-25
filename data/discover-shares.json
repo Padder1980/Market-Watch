@@ -1,31 +1,31 @@
 {
- "asOf": "2026-12-24",
+ "asOf": "2026-12-25",
  "entries": [
   {
    "id": "AAPL",
    "symbol": "AAPL",
    "name": "Apple",
-   "price": 342.42999,
+   "price": 345.67001,
    "currency": "USD",
-   "move1": 0.002605785483229317,
-   "move30": -0.01744575428407369,
+   "move1": 0.009461846493059811,
+   "move30": -0.028006607991451826,
    "rating": {
     "id": "AAPL",
     "symbol": "AAPL",
     "name": "Apple",
     "kind": "equity",
     "stars": 4,
-    "composite": 68.63912170978301,
+    "composite": 68.43385213384585,
     "trend": {
-     "score": 65.62625890569441,
+     "score": 65.31354234519853,
      "confidence": 1,
      "reasons": [
-      "Price is 0.9% below its 50-day average.",
+      "Price is 0.0% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +1.9%.",
-      "Six-month return +24.5%.",
-      "Rising overall, but the path is erratic (R² 0.59) — a less reliable trend.",
-      "4.5% below its 12-month high."
+      "Three-month return +1.3%.",
+      "Six-month return +21.8%.",
+      "Rising overall, but the path is erratic (R² 0.58) — a less reliable trend.",
+      "3.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -36,7 +36,7 @@
      ]
     },
     "fundamentals": {
-     "score": 73.15841591591591,
+     "score": 73.11431681681681,
      "confidence": 1,
      "reasons": [
       "Revenue +15.1% year on year.",
@@ -63,7 +63,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2401967588182616,
+     "annualisedVol": 0.23892105758595605,
      "maxDrawdown": 0.13822984730423848,
      "worstDay": 0.07353864599881954,
      "reasons": [
@@ -79,34 +79,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.384208848678341,
+   "deltaComposite": -0.20526957593716588,
    "isNew": false
   },
   {
    "id": "MSFT",
    "symbol": "MSFT",
    "name": "Microsoft",
-   "price": 460.20999,
+   "price": 466.63,
    "currency": "USD",
-   "move1": 0.002832777668823949,
-   "move30": -0.13682568854522226,
+   "move1": 0.013950175223271355,
+   "move30": -0.10458043098651004,
    "rating": {
     "id": "MSFT",
     "symbol": "MSFT",
     "name": "Microsoft",
     "kind": "equity",
-    "stars": 4,
-    "composite": 64.11386035041794,
+    "stars": 3,
+    "composite": 63.19153439323648,
     "trend": {
-     "score": 48.426664147593456,
+     "score": 46.909784549288034,
      "confidence": 1,
      "reasons": [
-      "Price is 7.4% below its 50-day average.",
+      "Price is 5.9% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -7.6%.",
-      "Six-month return +30.4%.",
-      "Rising overall, but the path is erratic (R² 0.26) — a less reliable trend.",
-      "17.2% below its 12-month high."
+      "Three-month return -9.6%.",
+      "Six-month return +25.1%.",
+      "Rising overall, but the path is erratic (R² 0.23) — a less reliable trend.",
+      "16.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -117,7 +117,7 @@
      ]
     },
     "fundamentals": {
-     "score": 87.64465465465464,
+     "score": 87.61415915915916,
      "confidence": 1,
      "reasons": [
       "Revenue +17.9% year on year.",
@@ -125,7 +125,7 @@
       "Net margin 41.2%.",
       "Return on equity 33.2%.",
       "Debt to equity 0.23×.",
-      "Price/earnings 23.9×."
+      "Price/earnings 24.0×."
      ]
     },
     "network": {
@@ -144,7 +144,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.2957559641943264,
+     "annualisedVol": 0.2958438120015982,
      "maxDrawdown": 0.34910623084888737,
      "worstDay": 0.09993148267342145,
      "reasons": [
@@ -160,34 +160,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.7280151532613459,
+   "deltaComposite": -0.9223259571814566,
    "isNew": false
   },
   {
    "id": "GOOGL",
    "symbol": "GOOGL",
    "name": "Alphabet",
-   "price": 289.42001,
+   "price": 292.91,
    "currency": "USD",
-   "move1": -0.0017246136270483436,
-   "move30": 0.00709864987125064,
+   "move1": 0.012058564990029552,
+   "move30": -0.001840211216895149,
    "rating": {
     "id": "GOOGL",
     "symbol": "GOOGL",
     "name": "Alphabet",
     "kind": "equity",
     "stars": 2,
-    "composite": 48.081041523039936,
+    "composite": 49.206595283294085,
     "trend": {
-     "score": 17.304748884746253,
+     "score": 19.24145259928392,
      "confidence": 1,
      "reasons": [
-      "Price is 1.5% below its 50-day average.",
+      "Price is 0.1% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -15.5%.",
-      "Six-month return -15.8%.",
+      "Three-month return -14.8%.",
+      "Six-month return -13.2%.",
       "The underlying direction over six months is down.",
-      "28.1% below its 12-month high."
+      "27.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -198,7 +198,7 @@
      ]
     },
     "fundamentals": {
-     "score": 94.24548048048047,
+     "score": 94.15430930930931,
      "confidence": 1,
      "reasons": [
       "Revenue +22.2% year on year.",
@@ -206,7 +206,7 @@
       "Net margin 50.0%.",
       "Return on equity 42.6%.",
       "Debt to equity 0.18×.",
-      "Price/earnings 15.1×."
+      "Price/earnings 15.3×."
      ]
     },
     "network": {
@@ -225,7 +225,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.3271539459319436,
+     "annualisedVol": 0.32703087734582736,
      "maxDrawdown": 0.34784657990164414,
      "worstDay": 0.1264120124838557,
      "reasons": [
@@ -241,34 +241,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.2849257257540927,
+   "deltaComposite": 1.1255537602541494,
    "isNew": false
   },
   {
    "id": "AMZN",
    "symbol": "AMZN",
    "name": "Amazon",
-   "price": 273.23999,
+   "price": 274.20999,
    "currency": "USD",
-   "move1": 0.0015027673460676905,
-   "move30": 0.00874954775353487,
+   "move1": 0.0035499928103497336,
+   "move30": 0.030206182882887678,
    "rating": {
     "id": "AMZN",
     "symbol": "AMZN",
     "name": "Amazon",
     "kind": "equity",
     "stars": 3,
-    "composite": 63.92348080138223,
+    "composite": 63.72801087061779,
     "trend": {
-     "score": 52.26216770200343,
+     "score": 51.94626436394255,
      "confidence": 1,
      "reasons": [
-      "Price is 6.2% above its 50-day average.",
+      "Price is 6.4% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +9.6%.",
-      "Six-month return +20.4%.",
+      "Three-month return +9.8%.",
+      "Six-month return +17.8%.",
       "Rising overall, but the path is erratic (R² 0.09) — a less reliable trend.",
-      "3.8% below its 12-month high."
+      "3.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -279,7 +279,7 @@
      ]
     },
     "fundamentals": {
-     "score": 81.41545045045045,
+     "score": 81.40063063063063,
      "confidence": 1,
      "reasons": [
       "Revenue +15.3% year on year.",
@@ -306,7 +306,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.32797653425822726,
+     "annualisedVol": 0.3278628129726411,
      "maxDrawdown": 0.21736224409448823,
      "worstDay": 0.08269616846781436,
      "reasons": [
@@ -322,34 +322,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.5841950000662237,
+   "deltaComposite": -0.19546993076444608,
    "isNew": false
   },
   {
    "id": "NVDA",
    "symbol": "NVDA",
    "name": "NVIDIA",
-   "price": 140.81,
+   "price": 141.83,
    "currency": "USD",
-   "move1": 0.04357822897637509,
-   "move30": -0.16626206406536792,
+   "move1": 0.0072438037071231864,
+   "move30": -0.18361825821677302,
    "rating": {
     "id": "NVDA",
     "symbol": "NVDA",
     "name": "NVIDIA",
     "kind": "equity",
     "stars": 2,
-    "composite": 45.24799530056149,
+    "composite": 45.02835838532389,
     "trend": {
-     "score": 11.091964139574477,
+     "score": 10.913229941505794,
      "confidence": 1,
      "reasons": [
-      "Price is 16.6% below its 50-day average.",
+      "Price is 15.2% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -37.3%.",
-      "Six-month return -28.1%.",
+      "Three-month return -37.0%.",
+      "Six-month return -26.3%.",
       "The underlying direction over six months is down.",
-      "41.1% below its 12-month high."
+      "40.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -360,7 +360,7 @@
      ]
     },
     "fundamentals": {
-     "score": 96.48204204204204,
+     "score": 96.20105105105104,
      "confidence": 1,
      "reasons": [
       "Revenue +93.3% year on year.",
@@ -368,7 +368,7 @@
       "Net margin 62.5%.",
       "Return on equity 106.7%.",
       "Debt to equity 0.12×.",
-      "Price/earnings 14.3×."
+      "Price/earnings 14.9×."
      ]
     },
     "network": {
@@ -387,7 +387,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.4652821678586322,
+     "annualisedVol": 0.46522071487798533,
      "maxDrawdown": 0.5016719820401279,
      "worstDay": 0.14008768324428,
      "reasons": [
@@ -403,35 +403,35 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.06833119679829736,
+   "deltaComposite": -0.21963691523760076,
    "isNew": false
   },
   {
    "id": "META",
    "symbol": "META",
    "name": "Meta Platforms",
-   "price": 730.21997,
+   "price": 736.89001,
    "currency": "USD",
-   "move1": -0.002486213942812898,
-   "move30": 0.13849601430493141,
+   "move1": 0.009134288671946322,
+   "move30": 0.17195474746076456,
    "rating": {
     "id": "META",
     "symbol": "META",
     "name": "Meta Platforms",
     "kind": "equity",
     "stars": 4,
-    "composite": 65.13021586138534,
+    "composite": 64.11455547504755,
     "trend": {
-     "score": 48.093883292499086,
+     "score": 46.382557423377555,
      "confidence": 1,
      "reasons": [
-      "Price is 12.5% above its 50-day average.",
+      "Price is 13.6% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -6.1%.",
-      "Six-month return +34.5%.",
+      "Three-month return -2.0%.",
+      "Six-month return +33.9%.",
       "Rising overall, but the path is erratic (R² 0.15) — a less reliable trend.",
-      "Stretched further above its own 50-day average than it has been 94% of this year. Scored down: a run this extended has more room to snap back than to continue.",
-      "6.1% below its 12-month high."
+      "Stretched further above its own 50-day average than it has been 95% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "5.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -442,7 +442,7 @@
      ]
     },
     "fundamentals": {
-     "score": 90.68471471471473,
+     "score": 90.71255255255255,
      "confidence": 1,
      "reasons": [
       "Revenue +27.5% year on year.",
@@ -450,7 +450,7 @@
       "Net margin 31.1%.",
       "Return on equity 30.3%.",
       "Debt to equity 0.30×.",
-      "Price/earnings 24.9×."
+      "Price/earnings 24.8×."
      ]
     },
     "network": {
@@ -469,7 +469,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.3940831817267424,
+     "annualisedVol": 0.39395305050180934,
      "maxDrawdown": 0.33453168354430385,
      "worstDay": 0.11334762896876638,
      "reasons": [
@@ -485,33 +485,33 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.3976286985094646,
+   "deltaComposite": -1.0156603863377853,
    "isNew": false
   },
   {
    "id": "TSLA",
    "symbol": "TSLA",
    "name": "Tesla",
-   "price": 394.019989,
+   "price": 393.51999,
    "currency": "USD",
-   "move1": 0.004742934006527921,
-   "move30": 0.03749536310495549,
+   "move1": -0.0012689686157013602,
+   "move30": 0.00685700030703118,
    "rating": {
     "id": "TSLA",
     "symbol": "TSLA",
     "name": "Tesla",
     "kind": "equity",
     "stars": 2,
-    "composite": 36.35430159492055,
+    "composite": 36.462570860490864,
     "trend": {
-     "score": 41.89531747301573,
+     "score": 42.075766248966254,
      "confidence": 1,
      "reasons": [
-      "Price is 3.0% above its 50-day average.",
+      "Price is 2.8% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +4.3%.",
-      "Six-month return +5.0%.",
-      "Rising overall, but the path is erratic (R² 0.08) — a less reliable trend.",
+      "Three-month return +5.8%.",
+      "Six-month return +3.6%.",
+      "Rising overall, but the path is erratic (R² 0.09) — a less reliable trend.",
       "18.9% below its 12-month high."
      ]
     },
@@ -531,7 +531,7 @@
       "Net margin 3.1%.",
       "Return on equity 3.8%.",
       "Debt to equity 0.11×.",
-      "Price/earnings 480.6×."
+      "Price/earnings 481.4×."
      ]
     },
     "network": {
@@ -550,7 +550,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.5006453797791232,
+     "annualisedVol": 0.5006288796355228,
      "maxDrawdown": 0.3910345186576304,
      "worstDay": 0.14523678122946504,
      "reasons": [
@@ -566,35 +566,35 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.6088329789239992,
+   "deltaComposite": 0.10826926557031413,
    "isNew": false
   },
   {
    "id": "AVGO",
    "symbol": "AVGO",
    "name": "Broadcom",
-   "price": 399.64999,
+   "price": 398.38,
    "currency": "USD",
-   "move1": 0.027536355221885245,
-   "move30": 0.20383751419249618,
+   "move1": -0.0031777556156075137,
+   "move30": 0.1539887607902206,
    "rating": {
     "id": "AVGO",
     "symbol": "AVGO",
     "name": "Broadcom",
     "kind": "equity",
-    "stars": 3,
-    "composite": 62.83392845288347,
+    "stars": 4,
+    "composite": 64.67483961100226,
     "trend": {
-     "score": 49.82788876281379,
+     "score": 53.23451246478355,
      "confidence": 1,
      "reasons": [
-      "Price is 18.6% above its 50-day average.",
+      "Price is 17.8% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +14.1%.",
-      "Six-month return +5.5%.",
+      "Three-month return +12.9%.",
+      "Six-month return +9.1%.",
       "The underlying direction over six months is down.",
-      "Stretched further above its own 50-day average than it has been 93% of this year. Scored down: a run this extended has more room to snap back than to continue.",
-      "17.0% below its 12-month high."
+      "Stretched further above its own 50-day average than it has been 92% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "17.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -605,7 +605,7 @@
      ]
     },
     "fundamentals": {
-     "score": 82.342987987988,
+     "score": 81.83533033033034,
      "confidence": 1,
      "reasons": [
       "Revenue +66.8% year on year.",
@@ -613,7 +613,7 @@
       "Net margin 42.7%.",
       "Return on equity 47.9%.",
       "Debt to equity 0.51×.",
-      "Price/earnings 40.9×."
+      "Price/earnings 42.1×."
      ]
     },
     "network": {
@@ -632,7 +632,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.48001401444307445,
+     "annualisedVol": 0.47997113032013305,
      "maxDrawdown": 0.3946259236533438,
      "worstDay": 0.12586859908877568,
      "reasons": [
@@ -648,34 +648,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.7676605985631184,
+   "deltaComposite": 1.8409111581187858,
    "isNew": false
   },
   {
    "id": "ORCL",
    "symbol": "ORCL",
    "name": "Oracle",
-   "price": 117.82,
+   "price": 120.040001,
    "currency": "USD",
-   "move1": -0.002032847738994592,
-   "move30": -0.0013561620613664616,
+   "move1": 0.018842310303853527,
+   "move30": -0.06496338214675179,
    "rating": {
     "id": "ORCL",
     "symbol": "ORCL",
     "name": "Oracle",
     "kind": "equity",
     "stars": 2,
-    "composite": 45.38436675910316,
+    "composite": 47.78636625379719,
     "trend": {
-     "score": 25.224545199105858,
+     "score": 29.215084897469787,
      "confidence": 1,
      "reasons": [
-      "Price is 0.6% above its 50-day average.",
+      "Price is 2.7% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -15.6%.",
-      "Six-month return -22.7%.",
+      "Three-month return -12.4%.",
+      "Six-month return -19.2%.",
       "The underlying direction over six months is down.",
-      "52.5% below its 12-month high."
+      "51.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -686,7 +686,7 @@
      ]
     },
     "fundamentals": {
-     "score": 75.6240990990991,
+     "score": 75.6432882882883,
      "confidence": 1,
      "reasons": [
       "Revenue +27.5% year on year.",
@@ -694,7 +694,7 @@
       "Net margin 22.7%.",
       "Return on equity 30.8%.",
       "Debt to equity 1.65×.",
-      "Price/earnings 21.0×."
+      "Price/earnings 20.9×."
      ]
     },
     "network": {
@@ -713,7 +713,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.6220534385587474,
+     "annualisedVol": 0.6222126419983947,
      "maxDrawdown": 0.7112660954303931,
      "worstDay": 0.10833588222881196,
      "reasons": [
@@ -729,34 +729,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.2951898247062488,
+   "deltaComposite": 2.4019994946940315,
    "isNew": false
   },
   {
    "id": "ADBE",
    "symbol": "ADBE",
    "name": "Adobe",
-   "price": 205.059998,
+   "price": 209.3,
    "currency": "USD",
-   "move1": -0.0040312885521394115,
-   "move30": -0.13367132234896484,
+   "move1": 0.020676885015867397,
+   "move30": -0.11910778118233234,
    "rating": {
     "id": "ADBE",
     "symbol": "ADBE",
     "name": "Adobe",
     "kind": "equity",
     "stars": 3,
-    "composite": 54.846960218122575,
+    "composite": 55.86383242893078,
     "trend": {
-     "score": 37.964888651825916,
+     "score": 39.6463723665363,
      "confidence": 1,
      "reasons": [
-      "Price is 11.4% below its 50-day average.",
+      "Price is 9.3% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -14.2%.",
-      "Six-month return +6.0%.",
+      "Three-month return -11.1%.",
+      "Six-month return +3.2%.",
       "The underlying direction over six months is down.",
-      "42.0% below its 12-month high."
+      "40.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -767,7 +767,7 @@
      ]
     },
     "fundamentals": {
-     "score": 80.17006756756756,
+     "score": 80.19002252252251,
      "confidence": 1,
      "reasons": [
       "Revenue +12.1% year on year.",
@@ -775,7 +775,7 @@
       "Net margin 27.4%.",
       "Return on equity 62.2%.",
       "Debt to equity 0.50×.",
-      "Price/earnings 11.0×."
+      "Price/earnings 10.9×."
      ]
     },
     "network": {
@@ -794,7 +794,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.37466486789493303,
+     "annualisedVol": 0.37490443123115547,
      "maxDrawdown": 0.5360980635110317,
      "worstDay": 0.07583953591815551,
      "reasons": [
@@ -810,35 +810,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.09742574631155065,
+   "deltaComposite": 1.0168722108082022,
    "isNew": false
   },
   {
    "id": "CRM",
    "symbol": "CRM",
    "name": "Salesforce",
-   "price": 153.8,
+   "price": 156.67,
    "currency": "USD",
-   "move1": -0.005753442368608086,
-   "move30": -0.27955780400974317,
+   "move1": 0.018660598179453647,
+   "move30": -0.2813632220884259,
    "rating": {
     "id": "CRM",
     "symbol": "CRM",
     "name": "Salesforce",
     "kind": "equity",
     "stars": 2,
-    "composite": 45.465648277144425,
+    "composite": 44.53090702154865,
     "trend": {
-     "score": 21.684018399845318,
+     "score": 20.103984175053558,
      "confidence": 1,
      "reasons": [
-      "Price is 24.2% below its 50-day average.",
+      "Price is 22.2% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -35.4%.",
-      "Six-month return +2.4%.",
-      "Rising overall, but the path is erratic (R² 0.02) — a less reliable trend.",
-      "RSI 22 — heavily sold off, which cuts both ways.",
-      "42.2% below its 12-month high."
+      "Three-month return -33.1%.",
+      "Six-month return -1.1%.",
+      "Rising overall, but the path is erratic (R² 0.01) — a less reliable trend.",
+      "41.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -849,7 +848,7 @@
      ]
     },
     "fundamentals": {
-     "score": 81.13809309309309,
+     "score": 81.1712912912913,
      "confidence": 1,
      "reasons": [
       "Revenue +12.4% year on year.",
@@ -857,7 +856,7 @@
       "Net margin 21.2%.",
       "Return on equity 22.3%.",
       "Debt to equity 0.96×.",
-      "Price/earnings 12.8×."
+      "Price/earnings 12.7×."
      ]
     },
     "network": {
@@ -876,12 +875,12 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.4204432328904021,
-     "maxDrawdown": 0.4703267422790649,
+     "annualisedVol": 0.41979246782369656,
+     "maxDrawdown": 0.45842202099642837,
      "worstDay": 0.09453986873341713,
      "reasons": [
       "Annualised volatility 42%.",
-      "Fell 47% from a peak at its worst point in this window.",
+      "Fell 46% from a peak at its worst point in this window.",
       "Worst single day -9.5%."
      ]
     },
@@ -892,35 +891,36 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.2690971398021631,
+   "deltaComposite": -0.9347412555957746,
    "isNew": false
   },
   {
    "id": "CSCO",
    "symbol": "CSCO",
    "name": "Cisco",
-   "price": 131.089996,
+   "price": 133.23,
    "currency": "USD",
-   "move1": 0.003598193232276836,
-   "move30": 0.3356087213448804,
+   "move1": 0.016324693457157258,
+   "move30": 0.3222508932115917,
    "rating": {
     "id": "CSCO",
     "symbol": "CSCO",
     "name": "Cisco",
     "kind": "equity",
     "stars": 4,
-    "composite": 72.28235271194814,
+    "composite": 73.20709327712372,
     "trend": {
-     "score": 68.44455181721085,
+     "score": 69.95332363004104,
      "confidence": 1,
      "reasons": [
-      "Price is 22.2% above its 50-day average.",
+      "Price is 23.7% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +22.5%.",
-      "Six-month return +10.2%.",
+      "Three-month return +24.9%.",
+      "Six-month return +17.1%.",
       "The underlying direction over six months is down.",
-      "Stretched further above its own 50-day average than it has been 94% of this year. Scored down: a run this extended has more room to snap back than to continue.",
-      "0.3% below its 12-month high."
+      "Stretched further above its own 50-day average than it has been 95% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "RSI 76 — in overbought territory.",
+      "Sitting at its 12-month high."
      ]
     },
     "analyst": {
@@ -931,7 +931,7 @@
      ]
     },
     "fundamentals": {
-     "score": 78.03905405405406,
+     "score": 78.08774774774776,
      "confidence": 1,
      "reasons": [
       "Revenue +16.1% year on year.",
@@ -939,7 +939,7 @@
       "Net margin 22.3%.",
       "Return on equity 30.1%.",
       "Debt to equity 0.58×.",
-      "Price/earnings 34.7×."
+      "Price/earnings 34.5×."
      ]
     },
     "network": {
@@ -958,7 +958,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.3394901334593314,
+     "annualisedVol": 0.3396506212155684,
      "maxDrawdown": 0.3027692307692308,
      "worstDay": 0.1232172083235914,
      "reasons": [
@@ -974,34 +974,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.5424635185874536,
+   "deltaComposite": 0.9247405651755827,
    "isNew": false
   },
   {
    "id": "INTC",
    "symbol": "INTC",
    "name": "Intel",
-   "price": 58,
+   "price": 57.07,
    "currency": "USD",
-   "move1": 0.019869878670652374,
-   "move30": -0.0022363667641494,
+   "move1": -0.01603448275862074,
+   "move30": -0.08687999999999996,
    "rating": {
     "id": "INTC",
     "symbol": "INTC",
     "name": "Intel",
     "kind": "equity",
     "stars": 1,
-    "composite": 17.65485354222909,
+    "composite": 17.522765883831827,
     "trend": {
-     "score": 5.693089237048488,
+     "score": 5.472943139719716,
      "confidence": 1,
      "reasons": [
-      "Price is 11.7% below its 50-day average.",
+      "Price is 12.0% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -54.5%.",
-      "Six-month return -56.3%.",
+      "Three-month return -53.6%.",
+      "Six-month return -55.5%.",
       "The underlying direction over six months is down.",
-      "58.8% below its 12-month high."
+      "59.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1037,7 +1037,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.7838448482781956,
+     "annualisedVol": 0.7836874561158668,
      "maxDrawdown": 0.6361572300269618,
      "worstDay": 0.28576083414793085,
      "reasons": [
@@ -1053,34 +1053,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.1531761875389286,
+   "deltaComposite": -0.1320876583972641,
    "isNew": false
   },
   {
    "id": "AMD",
    "symbol": "AMD",
    "name": "Advanced Micro Devices",
-   "price": 487.62,
+   "price": 481.10001,
    "currency": "USD",
-   "move1": 0.025187094752604944,
-   "move30": -0.05355101595267886,
+   "move1": -0.013371047126861102,
+   "move30": -0.12986074769901446,
    "rating": {
     "id": "AMD",
     "symbol": "AMD",
     "name": "Advanced Micro Devices",
     "kind": "equity",
     "stars": 3,
-    "composite": 58.61566812868548,
+    "composite": 57.80289378165807,
     "trend": {
-     "score": 52.142780214475785,
+     "score": 50.788156302763454,
      "confidence": 1,
      "reasons": [
-      "Price is 0.1% above its 50-day average.",
+      "Price is 0.9% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -22.5%.",
-      "Six-month return -8.4%.",
+      "Three-month return -23.7%.",
+      "Six-month return -7.8%.",
       "The underlying direction over six months is down.",
-      "24.9% below its 12-month high."
+      "25.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1099,7 +1099,7 @@
       "Net margin 16.8%.",
       "Return on equity 11.6%.",
       "Debt to equity 0.10×.",
-      "Price/earnings 102.4×."
+      "Price/earnings 105.0×."
      ]
     },
     "network": {
@@ -1118,7 +1118,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.7136473110603442,
+     "annualisedVol": 0.7137542141738071,
      "maxDrawdown": 0.3772905015949771,
      "worstDay": 0.17314443847837768,
      "reasons": [
@@ -1134,34 +1134,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.9604804888261285,
+   "deltaComposite": -0.8127743470274069,
    "isNew": false
   },
   {
    "id": "IBM",
    "symbol": "IBM",
    "name": "IBM",
-   "price": 280.079987,
+   "price": 284.53,
    "currency": "USD",
-   "move1": -0.0024220792697650095,
-   "move30": 0.14538088169140817,
+   "move1": 0.015888364776309283,
+   "move30": 0.14628152445411313,
    "rating": {
     "id": "IBM",
     "symbol": "IBM",
     "name": "IBM",
     "kind": "equity",
     "stars": 3,
-    "composite": 61.9788450397906,
+    "composite": 62.97158933051846,
     "trend": {
-     "score": 58.75377076201337,
+     "score": 60.39107731262585,
      "confidence": 1,
      "reasons": [
-      "Price is 10.5% above its 50-day average.",
+      "Price is 11.8% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +23.4%.",
-      "Six-month return +8.4%.",
-      "Rising overall, but the path is erratic (R² 0.05) — a less reliable trend.",
-      "14.9% below its 12-month high."
+      "Three-month return +26.2%.",
+      "Six-month return +4.7%.",
+      "Rising overall, but the path is erratic (R² 0.07) — a less reliable trend.",
+      "13.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1172,7 +1172,7 @@
      ]
     },
     "fundamentals": {
-     "score": 66.81645645645646,
+     "score": 66.84235735735736,
      "confidence": 1,
      "reasons": [
       "Revenue +6.8% year on year.",
@@ -1180,7 +1180,7 @@
       "Net margin 16.0%.",
       "Return on equity 32.9%.",
       "Debt to equity 1.80×.",
-      "Price/earnings 23.8×."
+      "Price/earnings 23.7×."
      ]
     },
     "network": {
@@ -1199,7 +1199,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.4413433896966874,
+     "annualisedVol": 0.4415162011978401,
      "maxDrawdown": 0.3749962222459611,
      "worstDay": 0.25207594142314915,
      "reasons": [
@@ -1215,34 +1215,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.769004192929664,
+   "deltaComposite": 0.9927442907278632,
    "isNew": false
   },
   {
    "id": "QCOM",
    "symbol": "QCOM",
    "name": "Qualcomm",
-   "price": 164.19,
+   "price": 164.86,
    "currency": "USD",
-   "move1": 0.014834106856672635,
-   "move30": -0.05382354636085984,
+   "move1": 0.004080638284913896,
+   "move30": -0.06631935966928915,
    "rating": {
     "id": "QCOM",
     "symbol": "QCOM",
     "name": "Qualcomm",
     "kind": "equity",
     "stars": 3,
-    "composite": 55.619057446319346,
+    "composite": 56.068094808973534,
     "trend": {
-     "score": 39.51875940752924,
+     "score": 40.32376161855948,
      "confidence": 1,
      "reasons": [
-      "Price is 2.0% below its 50-day average.",
+      "Price is 1.5% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -15.5%.",
-      "Six-month return -19.9%.",
+      "Three-month return -18.4%.",
+      "Six-month return -13.0%.",
       "The underlying direction over six months is down.",
-      "34.6% below its 12-month high."
+      "34.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1253,7 +1253,7 @@
      ]
     },
     "fundamentals": {
-     "score": 79.7695045045045,
+     "score": 79.6845945945946,
      "confidence": 1,
      "reasons": [
       "Revenue -2.6% year on year.",
@@ -1261,7 +1261,7 @@
       "Net margin 31.6%.",
       "Return on equity 50.3%.",
       "Debt to equity 0.50×.",
-      "Price/earnings 12.7×."
+      "Price/earnings 12.9×."
      ]
     },
     "network": {
@@ -1280,7 +1280,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.5040326881510001,
+     "annualisedVol": 0.5039204935832626,
      "maxDrawdown": 0.41845272219818785,
      "worstDay": 0.1145960510251337,
      "reasons": [
@@ -1296,34 +1296,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.0251742610737224,
+   "deltaComposite": 0.44903736265418814,
    "isNew": false
   },
   {
    "id": "JPM",
    "symbol": "JPM",
    "name": "JPMorgan Chase",
-   "price": 308.98999,
+   "price": 311.5,
    "currency": "USD",
-   "move1": 0.00484549593495931,
-   "move30": -0.09670540042407172,
+   "move1": 0.008123272860716346,
+   "move30": -0.092868193806803,
    "rating": {
     "id": "JPM",
     "symbol": "JPM",
     "name": "JPMorgan Chase",
     "kind": "equity",
-    "stars": 2,
-    "composite": 49.950414702621764,
+    "stars": 3,
+    "composite": 50.0135736348329,
     "trend": {
-     "score": 35.52723771758282,
+     "score": 35.650490592589364,
      "confidence": 1,
      "reasons": [
-      "Price is 4.9% below its 50-day average.",
+      "Price is 4.0% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -8.7%.",
-      "Six-month return -7.8%.",
+      "Three-month return -9.2%.",
+      "Six-month return -5.3%.",
       "The underlying direction over six months is down.",
-      "15.4% below its 12-month high."
+      "14.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1334,7 +1334,7 @@
      ]
     },
     "fundamentals": {
-     "score": 71.58518018018017,
+     "score": 71.55819819819818,
      "confidence": 1,
      "reasons": [
       "Revenue +109.0% year on year.",
@@ -1361,7 +1361,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.21531694060419526,
+     "annualisedVol": 0.2154029491441581,
      "maxDrawdown": 0.2047483215057867,
      "worstDay": 0.046635514312220794,
      "reasons": [
@@ -1377,34 +1377,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.1990078138489153,
+   "deltaComposite": 0.06315893221113811,
    "isNew": false
   },
   {
    "id": "BAC",
    "symbol": "BAC",
    "name": "Bank of America",
-   "price": 46.89,
+   "price": 47.45,
    "currency": "USD",
-   "move1": 0.007736943907156624,
-   "move30": -0.07478295185477501,
+   "move1": 0.011942844956280618,
+   "move30": -0.06354845075981841,
    "rating": {
     "id": "BAC",
     "symbol": "BAC",
     "name": "Bank of America",
     "kind": "equity",
     "stars": 1,
-    "composite": 34.593633198118795,
+    "composite": 35.40809944662475,
     "trend": {
-     "score": 10.93681108595375,
+     "score": 12.31746804667689,
      "confidence": 1,
      "reasons": [
-      "Price is 3.9% below its 50-day average.",
+      "Price is 2.6% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
       "Three-month return -16.3%.",
-      "Six-month return -19.4%.",
+      "Six-month return -18.0%.",
       "The underlying direction over six months is down.",
-      "27.7% below its 12-month high."
+      "26.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1415,7 +1415,7 @@
      ]
     },
     "fundamentals": {
-     "score": 70.07886636636637,
+     "score": 70.04404654654655,
      "confidence": 1,
      "reasons": [
       "Revenue +99.4% year on year.",
@@ -1423,7 +1423,7 @@
       "Net margin 30.2%.",
       "Return on equity 10.7%.",
       "Debt to equity 2.35×.",
-      "Price/earnings 10.0×."
+      "Price/earnings 10.1×."
      ]
     },
     "network": {
@@ -1442,7 +1442,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.2176257637001878,
+     "annualisedVol": 0.21781220700177342,
      "maxDrawdown": 0.3178521833050455,
      "worstDay": 0.05136385388419207,
      "reasons": [
@@ -1458,34 +1458,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.47450323120936844,
+   "deltaComposite": 0.8144662485059584,
    "isNew": false
   },
   {
    "id": "WFC",
    "symbol": "WFC",
    "name": "Wells Fargo",
-   "price": 79.41,
+   "price": 79.84,
    "currency": "USD",
-   "move1": 0.014176245210727911,
-   "move30": -0.07404384328358216,
+   "move1": 0.0054149351467069895,
+   "move30": -0.0694638694638694,
    "rating": {
     "id": "WFC",
     "symbol": "WFC",
     "name": "Wells Fargo",
     "kind": "equity",
     "stars": 3,
-    "composite": 50.39583635211932,
+    "composite": 50.46282770068078,
     "trend": {
-     "score": 38.05764140768633,
+     "score": 38.17707143306657,
      "confidence": 1,
      "reasons": [
-      "Price is 2.6% below its 50-day average.",
+      "Price is 2.0% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -3.4%.",
-      "Six-month return -6.3%.",
+      "Three-month return -3.8%.",
+      "Six-month return -4.8%.",
       "The underlying direction over six months is down.",
-      "17.6% below its 12-month high."
+      "17.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1496,7 +1496,7 @@
      ]
     },
     "fundamentals": {
-     "score": 68.90312876876878,
+     "score": 68.89146210210211,
      "confidence": 1,
      "reasons": [
       "Revenue +72.7% year on year.",
@@ -1504,7 +1504,7 @@
       "Net margin 22.2%.",
       "Return on equity 12.8%.",
       "Debt to equity 2.51×.",
-      "Price/earnings 10.8×."
+      "Price/earnings 10.9×."
      ]
     },
     "network": {
@@ -1523,7 +1523,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2572582616543283,
+     "annualisedVol": 0.25721506834728974,
      "maxDrawdown": 0.24027388733271082,
      "worstDay": 0.05701754385964908,
      "reasons": [
@@ -1539,34 +1539,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.781147663560489,
+   "deltaComposite": 0.06699134856146571,
    "isNew": false
   },
   {
    "id": "GS",
    "symbol": "GS",
    "name": "Goldman Sachs",
-   "price": 815.60999,
+   "price": 819.19,
    "currency": "USD",
-   "move1": 0.005089478609195064,
-   "move30": -0.10391238093145383,
+   "move1": 0.004389365068959039,
+   "move30": -0.11611872983675176,
    "rating": {
     "id": "GS",
     "symbol": "GS",
     "name": "Goldman Sachs",
     "kind": "equity",
     "stars": 1,
-    "composite": 32.27629862709106,
+    "composite": 32.84922776710411,
     "trend": {
-     "score": 11.634561775882496,
+     "score": 12.60559983206041,
      "confidence": 1,
      "reasons": [
-      "Price is 4.8% below its 50-day average.",
+      "Price is 4.2% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -11.7%.",
-      "Six-month return -23.4%.",
+      "Three-month return -12.4%.",
+      "Six-month return -19.7%.",
       "The underlying direction over six months is down.",
-      "29.2% below its 12-month high."
+      "28.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1577,7 +1577,7 @@
      ]
     },
     "fundamentals": {
-     "score": 63.23890390390391,
+     "score": 63.21466966966967,
      "confidence": 1,
      "reasons": [
       "Revenue +10.5% year on year.",
@@ -1604,7 +1604,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.3037321196865025,
+     "annualisedVol": 0.30374554085049127,
      "maxDrawdown": 0.32837410377164733,
      "worstDay": 0.07473626480086115,
      "reasons": [
@@ -1620,34 +1620,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.8407897142863554,
+   "deltaComposite": 0.5729291400130521,
    "isNew": false
   },
   {
    "id": "MS",
    "symbol": "MS",
    "name": "Morgan Stanley",
-   "price": 167.72,
+   "price": 168.66,
    "currency": "USD",
-   "move1": 0.0025704466836300455,
-   "move30": -0.1057794838984858,
+   "move1": 0.005604579060338732,
+   "move30": -0.11515660248675319,
    "rating": {
     "id": "MS",
     "symbol": "MS",
     "name": "Morgan Stanley",
     "kind": "equity",
     "stars": 1,
-    "composite": 31.156978979796836,
+    "composite": 32.061770755317575,
     "trend": {
-     "score": 10.436941943305042,
+     "score": 11.954778085689444,
      "confidence": 1,
      "reasons": [
-      "Price is 5.2% below its 50-day average.",
+      "Price is 4.5% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -14.6%.",
-      "Six-month return -24.1%.",
+      "Three-month return -14.1%.",
+      "Six-month return -20.5%.",
       "The underlying direction over six months is down.",
-      "26.6% below its 12-month high."
+      "26.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1658,7 +1658,7 @@
      ]
     },
     "fundamentals": {
-     "score": 62.23703453453454,
+     "score": 62.222259759759766,
      "confidence": 1,
      "reasons": [
       "Revenue +12.0% year on year.",
@@ -1685,7 +1685,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.272416221212284,
+     "annualisedVol": 0.27243800300666043,
      "maxDrawdown": 0.3076350470356596,
      "worstDay": 0.06186274934572389,
      "reasons": [
@@ -1701,32 +1701,32 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.3450837540020615,
+   "deltaComposite": 0.9047917755207386,
    "isNew": false
   },
   {
    "id": "V",
    "symbol": "V",
    "name": "Visa",
-   "price": 440.76001,
+   "price": 447.41,
    "currency": "USD",
-   "move1": 0.0046499133843909135,
-   "move30": 0.04198583924349886,
+   "move1": 0.015087552974690333,
+   "move30": 0.051368841531402865,
    "rating": {
     "id": "V",
     "symbol": "V",
     "name": "Visa",
     "kind": "equity",
     "stars": 5,
-    "composite": 81.10789842412086,
+    "composite": 82.16692563245128,
     "trend": {
-     "score": 85.87334922538662,
+     "score": 87.68740358161298,
      "confidence": 1,
      "reasons": [
-      "Price is 4.9% above its 50-day average.",
+      "Price is 6.2% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +19.8%.",
-      "Six-month return +33.4%.",
+      "Three-month return +21.8%.",
+      "Six-month return +33.1%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.85). That is about direction, not calmness; see risk.",
       "Sitting at its 12-month high."
      ]
@@ -1739,7 +1739,7 @@
      ]
     },
     "fundamentals": {
-     "score": 73.95972222222223,
+     "score": 73.88620870870871,
      "confidence": 1,
      "reasons": [
       "Revenue +14.8% year on year.",
@@ -1747,7 +1747,7 @@
       "Net margin 51.2%.",
       "Return on equity 64.5%.",
       "Debt to equity 0.61×.",
-      "Price/earnings 35.0×."
+      "Price/earnings 35.2×."
      ]
     },
     "network": {
@@ -1766,7 +1766,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2178537121423338,
+     "annualisedVol": 0.21790993310237913,
      "maxDrawdown": 0.208379121909405,
      "worstDay": 0.04994609719833332,
      "reasons": [
@@ -1782,34 +1782,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.1378802327236599,
+   "deltaComposite": 1.05902720833042,
    "isNew": false
   },
   {
    "id": "MA",
    "symbol": "MA",
    "name": "Mastercard",
-   "price": 673.37,
+   "price": 685.48999,
    "currency": "USD",
-   "move1": 0.0052098883382099,
-   "move30": 0.02205386639910145,
+   "move1": 0.017999005004678104,
+   "move30": 0.03747371959722501,
    "rating": {
     "id": "MA",
     "symbol": "MA",
     "name": "Mastercard",
     "kind": "equity",
     "stars": 4,
-    "composite": 76.6361980742974,
+    "composite": 77.78527742237306,
     "trend": {
-     "score": 85.83768247618134,
+     "score": 87.80665856681796,
      "confidence": 1,
      "reasons": [
-      "Price is 4.0% above its 50-day average.",
+      "Price is 5.6% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +19.0%.",
-      "Six-month return +37.7%.",
+      "Three-month return +20.8%.",
+      "Six-month return +37.4%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.84). That is about direction, not calmness; see risk.",
-      "0.6% below its 12-month high."
+      "Sitting at its 12-month high."
      ]
     },
     "analyst": {
@@ -1820,7 +1820,7 @@
      ]
     },
     "fundamentals": {
-     "score": 62.83397147147147,
+     "score": 62.7532057057057,
      "confidence": 1,
      "reasons": [
       "Revenue +15.3% year on year.",
@@ -1828,7 +1828,7 @@
       "Net margin 46.7%.",
       "Return on equity 252.9%.",
       "Debt to equity 3.54×.",
-      "Price/earnings 34.4×."
+      "Price/earnings 34.6×."
      ]
     },
     "network": {
@@ -1847,7 +1847,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.22147500015858354,
+     "annualisedVol": 0.22170016417775149,
      "maxDrawdown": 0.2127187554187674,
      "worstDay": 0.05771161780997436,
      "reasons": [
@@ -1863,34 +1863,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.229684703875094,
+   "deltaComposite": 1.1490793480756594,
    "isNew": false
   },
   {
    "id": "AXP",
    "symbol": "AXP",
    "name": "American Express",
-   "price": 302.54001,
+   "price": 306.66,
    "currency": "USD",
-   "move1": 0.007492756752047747,
-   "move30": -0.0646756342260445,
+   "move1": 0.013618000475375203,
+   "move30": -0.05091142492994405,
    "rating": {
     "id": "AXP",
     "symbol": "AXP",
     "name": "American Express",
     "kind": "equity",
     "stars": 2,
-    "composite": 41.996449889369096,
+    "composite": 42.95941496787487,
     "trend": {
-     "score": 30.403817883683228,
+     "score": 32.045756678189846,
      "confidence": 1,
      "reasons": [
-      "Price is 3.4% below its 50-day average.",
+      "Price is 2.1% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -1.0%.",
-      "Six-month return -11.7%.",
+      "Three-month return -0.7%.",
+      "Six-month return -9.9%.",
       "The underlying direction over six months is down.",
-      "21.1% below its 12-month high."
+      "20.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1901,7 +1901,7 @@
      ]
     },
     "fundamentals": {
-     "score": 59.385397897897896,
+     "score": 59.32990240240241,
      "confidence": 1,
      "reasons": [
       "Revenue +9.0% year on year.",
@@ -1909,7 +1909,7 @@
       "Net margin 14.8%.",
       "Return on equity 35.6%.",
       "Debt to equity 6.01×.",
-      "Price/earnings 16.4×."
+      "Price/earnings 16.6×."
      ]
     },
     "network": {
@@ -1928,7 +1928,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.25339217599988945,
+     "annualisedVol": 0.2535541612518109,
      "maxDrawdown": 0.2489542479941218,
      "worstDay": 0.07879046645620702,
      "reasons": [
@@ -1944,34 +1944,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.3021248113227557,
+   "deltaComposite": 0.9629650785057748,
    "isNew": false
   },
   {
    "id": "BLK",
    "symbol": "BLK",
    "name": "BlackRock",
-   "price": 1129.71997,
+   "price": 1142.030029,
    "currency": "USD",
-   "move1": 0.009968102575972138,
-   "move30": -0.07562905411563137,
+   "move1": 0.01089655784344501,
+   "move30": -0.06872652663389223,
    "rating": {
     "id": "BLK",
     "symbol": "BLK",
     "name": "BlackRock",
     "kind": "equity",
     "stars": 3,
-    "composite": 60.02394239471362,
+    "composite": 60.551834464369584,
     "trend": {
-     "score": 51.67247155875693,
+     "score": 52.55772711028563,
      "confidence": 1,
      "reasons": [
-      "Price is 1.4% below its 50-day average.",
+      "Price is 0.5% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +5.2%.",
-      "Six-month return +16.2%.",
-      "Rising overall, but the path is erratic (R² 0.27) — a less reliable trend.",
-      "7.9% below its 12-month high."
+      "Three-month return +5.1%.",
+      "Six-month return +18.4%.",
+      "Rising overall, but the path is erratic (R² 0.25) — a less reliable trend.",
+      "6.9% below its 12-month high."
      ]
     },
     "analyst": {
@@ -1982,7 +1982,7 @@
      ]
     },
     "fundamentals": {
-     "score": 72.55114864864865,
+     "score": 72.5429954954955,
      "confidence": 1,
      "reasons": [
       "Revenue +24.7% year on year.",
@@ -2009,7 +2009,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2635653169674747,
+     "annualisedVol": 0.26363103458071835,
      "maxDrawdown": 0.23257299410205456,
      "worstDay": 0.07685989371980673,
      "reasons": [
@@ -2025,34 +2025,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.4790866435667951,
+   "deltaComposite": 0.5278920696559624,
    "isNew": false
   },
   {
    "id": "UNH",
    "symbol": "UNH",
    "name": "UnitedHealth Group",
-   "price": 346.31,
+   "price": 350.35001,
    "currency": "USD",
-   "move1": 0.006393333712863214,
-   "move30": -0.14516686413902058,
+   "move1": 0.01166587739308711,
+   "move30": -0.13051568471732766,
    "rating": {
     "id": "UNH",
     "symbol": "UNH",
     "name": "UnitedHealth Group",
     "kind": "equity",
     "stars": 1,
-    "composite": 34.17276573662383,
+    "composite": 34.4771520411472,
     "trend": {
-     "score": 28.592482433912586,
+     "score": 29.208771920430515,
      "confidence": 1,
      "reasons": [
-      "Price is 8.2% below its 50-day average.",
+      "Price is 6.9% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -7.7%.",
-      "Six-month return -16.7%.",
+      "Three-month return -7.0%.",
+      "Six-month return -18.1%.",
       "The underlying direction over six months is down.",
-      "20.6% below its 12-month high."
+      "19.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2063,7 +2063,7 @@
      ]
     },
     "fundamentals": {
-     "score": 42.543190690690686,
+     "score": 42.37972222222222,
      "confidence": 1,
      "reasons": [
       "Revenue +3.3% year on year.",
@@ -2071,7 +2071,7 @@
       "Net margin 3.5%.",
       "Return on equity 16.1%.",
       "Debt to equity 0.71×.",
-      "Price/earnings 19.4×."
+      "Price/earnings 19.7×."
      ]
     },
     "network": {
@@ -2090,7 +2090,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.37093615601008295,
+     "annualisedVol": 0.37102854087482073,
      "maxDrawdown": 0.2997945988377325,
      "worstDay": 0.1960527756781716,
      "reasons": [
@@ -2106,34 +2106,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.25233461744301167,
+   "deltaComposite": 0.30438630452336923,
    "isNew": false
   },
   {
    "id": "JNJ",
    "symbol": "JNJ",
    "name": "Johnson & Johnson",
-   "price": 256.17001,
+   "price": 257.76001,
    "currency": "USD",
-   "move1": 0.006878429368760264,
-   "move30": -0.08764865731177429,
+   "move1": 0.006206815544099076,
+   "move30": -0.08077454441710352,
    "rating": {
     "id": "JNJ",
     "symbol": "JNJ",
     "name": "Johnson & Johnson",
     "kind": "equity",
     "stars": 2,
-    "composite": 41.08725711596775,
+    "composite": 40.9100739685121,
     "trend": {
-     "score": 36.68044354162794,
+     "score": 36.4637268844571,
      "confidence": 1,
      "reasons": [
-      "Price is 4.1% below its 50-day average.",
+      "Price is 3.5% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -5.4%.",
-      "Six-month return +4.6%.",
-      "Rising overall, but the path is erratic (R² 0.09) — a less reliable trend.",
-      "10.4% below its 12-month high."
+      "Three-month return -5.0%.",
+      "Six-month return +1.2%.",
+      "Rising overall, but the path is erratic (R² 0.08) — a less reliable trend.",
+      "9.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2144,7 +2144,7 @@
      ]
     },
     "fundamentals": {
-     "score": 47.697477477477484,
+     "score": 47.579594594594596,
      "confidence": 1,
      "reasons": [
       "Revenue +7.8% year on year.",
@@ -2152,7 +2152,7 @@
       "Net margin 16.2%.",
       "Return on equity 19.6%.",
       "Debt to equity 0.55×.",
-      "Price/earnings 38.1×."
+      "Price/earnings 38.3×."
      ]
     },
     "network": {
@@ -2171,7 +2171,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.1974748040486746,
+     "annualisedVol": 0.19751187139533796,
      "maxDrawdown": 0.11489063867016625,
      "worstDay": 0.05733139736353854,
      "reasons": [
@@ -2187,34 +2187,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.09103095502406688,
+   "deltaComposite": -0.17718314745565067,
    "isNew": false
   },
   {
    "id": "LLY",
    "symbol": "LLY",
    "name": "Eli Lilly",
-   "price": 1329.22998,
+   "price": 1349.81006,
    "currency": "USD",
-   "move1": 0.005681997828934859,
-   "move30": -0.0719547417923817,
+   "move1": 0.015482708266931988,
+   "move30": -0.06086452808091547,
    "rating": {
     "id": "LLY",
     "symbol": "LLY",
     "name": "Eli Lilly",
     "kind": "equity",
     "stars": 4,
-    "composite": 70.03238996653415,
+    "composite": 70.29106864486467,
     "trend": {
-     "score": 65.71768698126061,
+     "score": 66.1488181118115,
      "confidence": 1,
      "reasons": [
-      "Price is 2.2% below its 50-day average.",
+      "Price is 0.9% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +12.5%.",
-      "Six-month return +17.9%.",
-      "Rising overall, but the path is erratic (R² 0.54) — a less reliable trend.",
-      "7.9% below its 12-month high."
+      "Three-month return +14.1%.",
+      "Six-month return +11.7%.",
+      "Rising overall, but the path is erratic (R² 0.55) — a less reliable trend.",
+      "6.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2233,7 +2233,7 @@
       "Net margin 31.9%.",
       "Return on equity 83.7%.",
       "Debt to equity 1.23×.",
-      "Price/earnings 45.1×."
+      "Price/earnings 45.3×."
      ]
     },
     "network": {
@@ -2252,7 +2252,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.35315725723754954,
+     "annualisedVol": 0.35331564999620746,
      "maxDrawdown": 0.23641619357078936,
      "worstDay": 0.14136421613944816,
      "reasons": [
@@ -2268,34 +2268,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.5892024673252223,
+   "deltaComposite": 0.2586786783305115,
    "isNew": false
   },
   {
    "id": "PFE",
    "symbol": "PFE",
    "name": "Pfizer",
-   "price": 26.45,
+   "price": 26.71,
    "currency": "USD",
-   "move1": 0.00685192234488019,
-   "move30": -0.09911444141689374,
+   "move1": 0.009829867674858273,
+   "move30": -0.09303904923599315,
    "rating": {
     "id": "PFE",
     "symbol": "PFE",
     "name": "Pfizer",
     "kind": "equity",
     "stars": 2,
-    "composite": 37.68456409802057,
+    "composite": 37.32584418415738,
     "trend": {
-     "score": 44.73386308629054,
+     "score": 44.21239295958163,
      "confidence": 1,
      "reasons": [
-      "Price is 7.7% below its 50-day average.",
+      "Price is 6.6% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -6.9%.",
-      "Six-month return +11.7%.",
-      "Rising overall, but the path is erratic (R² 0.44) — a less reliable trend.",
-      "14.1% below its 12-month high."
+      "Three-month return -6.8%.",
+      "Six-month return +10.0%.",
+      "Rising overall, but the path is erratic (R² 0.41) — a less reliable trend.",
+      "13.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2306,7 +2306,7 @@
      ]
     },
     "fundamentals": {
-     "score": 27.110615615615618,
+     "score": 26.996021021021022,
      "confidence": 1,
      "reasons": [
       "Revenue +1.3% year on year.",
@@ -2314,7 +2314,7 @@
       "Net margin 6.3%.",
       "Return on equity 4.6%.",
       "Debt to equity 0.70×.",
-      "Price/earnings 37.1×."
+      "Price/earnings 37.4×."
      ]
     },
     "network": {
@@ -2333,7 +2333,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2360000378068605,
+     "annualisedVol": 0.23593476366867322,
      "maxDrawdown": 0.17180902890548877,
      "worstDay": 0.04899856938483549,
      "reasons": [
@@ -2349,34 +2349,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.02387252394915862,
+   "deltaComposite": -0.35871991386319024,
    "isNew": false
   },
   {
    "id": "ABBV",
    "symbol": "ABBV",
    "name": "AbbVie",
-   "price": 290.73999,
+   "price": 292.62,
    "currency": "USD",
-   "move1": 0.008918277096218175,
-   "move30": -0.010718363649040108,
+   "move1": 0.006466293130160894,
+   "move30": -0.008000576039033924,
    "rating": {
     "id": "ABBV",
     "symbol": "ABBV",
     "name": "AbbVie",
     "kind": "equity",
     "stars": 4,
-    "composite": 65.8728466582068,
+    "composite": 65.80302337018065,
     "trend": {
-     "score": 74.79400368960391,
+     "score": 74.67763154289369,
      "confidence": 1,
      "reasons": [
-      "Price is 0.6% above its 50-day average.",
+      "Price is 1.2% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +9.7%.",
-      "Six-month return +19.6%.",
+      "Three-month return +10.7%.",
+      "Six-month return +15.5%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.81). That is about direction, not calmness; see risk.",
-      "3.2% below its 12-month high."
+      "2.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2395,7 +2395,7 @@
       "Net margin 15.7%.",
       "Return on equity 95.6%.",
       "Debt to equity 49.22×.",
-      "Price/earnings 49.3×."
+      "Price/earnings 49.7×."
      ]
     },
     "network": {
@@ -2414,7 +2414,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.24189458024585858,
+     "annualisedVol": 0.24192098720525376,
      "maxDrawdown": 0.19232343072264502,
      "worstDay": 0.0519657377123105,
      "reasons": [
@@ -2430,34 +2430,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.15102702183270367,
+   "deltaComposite": -0.0698232880261429,
    "isNew": false
   },
   {
    "id": "MRK",
    "symbol": "MRK",
    "name": "Merck",
-   "price": 137.88,
+   "price": 138.86,
    "currency": "USD",
-   "move1": 0.01240913429767243,
-   "move30": -0.06869302799000965,
+   "move1": 0.007107629823034589,
+   "move30": -0.05652935565493644,
    "rating": {
     "id": "MRK",
     "symbol": "MRK",
     "name": "Merck",
     "kind": "equity",
     "stars": 1,
-    "composite": 35.81709768899075,
+    "composite": 35.54472341398287,
     "trend": {
-     "score": 45.38886651868829,
+     "score": 44.93490939367515,
      "confidence": 1,
      "reasons": [
-      "Price is 3.3% below its 50-day average.",
+      "Price is 2.5% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -6.8%.",
-      "Six-month return +9.9%.",
-      "Rising overall, but the path is erratic (R² 0.25) — a less reliable trend.",
-      "11.9% below its 12-month high."
+      "Three-month return -6.7%.",
+      "Six-month return +7.9%.",
+      "Rising overall, but the path is erratic (R² 0.24) — a less reliable trend.",
+      "11.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2476,7 +2476,7 @@
       "Net margin 3.6%.",
       "Return on equity 5.3%.",
       "Debt to equity 1.20×.",
-      "Price/earnings 136.9×."
+      "Price/earnings 138.6×."
      ]
     },
     "network": {
@@ -2495,7 +2495,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.28706838093415876,
+     "annualisedVol": 0.28707809601099377,
      "maxDrawdown": 0.1511025886864812,
      "worstDay": 0.04440366972477061,
      "reasons": [
@@ -2511,34 +2511,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.0017981779507394435,
+   "deltaComposite": -0.27237427500787703,
    "isNew": false
   },
   {
    "id": "TMO",
    "symbol": "TMO",
    "name": "Thermo Fisher Scientific",
-   "price": 719.78003,
+   "price": 728.27002,
    "currency": "USD",
-   "move1": 0.0024093615053442097,
-   "move30": 0.0021999721219718715,
+   "move1": 0.011795256392428621,
+   "move30": 0.014713463245225489,
    "rating": {
     "id": "TMO",
     "symbol": "TMO",
     "name": "Thermo Fisher Scientific",
     "kind": "equity",
     "stars": 4,
-    "composite": 68.98707192739779,
+    "composite": 69.87424594481536,
     "trend": {
-     "score": 81.59904380292025,
+     "score": 83.10487437249006,
      "confidence": 1,
      "reasons": [
-      "Price is 3.7% above its 50-day average.",
+      "Price is 4.8% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +6.1%.",
-      "Six-month return +42.3%.",
+      "Three-month return +7.9%.",
+      "Six-month return +42.0%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.85). That is about direction, not calmness; see risk.",
-      "0.3% below its 12-month high."
+      "Sitting at its 12-month high."
      ]
     },
     "analyst": {
@@ -2549,7 +2549,7 @@
      ]
     },
     "fundamentals": {
-     "score": 50.069114114114114,
+     "score": 50.02830330330331,
      "confidence": 1,
      "reasons": [
       "Revenue +8.3% year on year.",
@@ -2557,7 +2557,7 @@
       "Net margin 14.9%.",
       "Return on equity 13.3%.",
       "Debt to equity 0.76×.",
-      "Price/earnings 37.6×."
+      "Price/earnings 37.7×."
      ]
     },
     "network": {
@@ -2576,7 +2576,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.3042981379652964,
+     "annualisedVol": 0.30404360848037887,
      "maxDrawdown": 0.3145046631557642,
      "worstDay": 0.09198796030927103,
      "reasons": [
@@ -2592,34 +2592,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.9004347361080534,
+   "deltaComposite": 0.8871740174175642,
    "isNew": false
   },
   {
    "id": "ABT",
    "symbol": "ABT",
    "name": "Abbott Laboratories",
-   "price": 106.77,
+   "price": 108.029999,
    "currency": "USD",
-   "move1": 0.007454236648424262,
-   "move30": -0.03340575774035848,
+   "move1": 0.01180105834972367,
+   "move30": -0.011528968798609207,
    "rating": {
     "id": "ABT",
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "kind": "equity",
     "stars": 2,
-    "composite": 43.13476680138345,
+    "composite": 43.98015388855857,
     "trend": {
-     "score": 47.31561233664008,
+     "score": 48.8120082326827,
      "confidence": 1,
      "reasons": [
-      "Price is 0.9% above its 50-day average.",
+      "Price is 2.0% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +5.6%.",
-      "Six-month return +14.5%.",
-      "Rising overall, but the path is erratic (R² 0.09) — a less reliable trend.",
-      "16.4% below its 12-month high."
+      "Three-month return +6.7%.",
+      "Six-month return +14.8%.",
+      "Rising overall, but the path is erratic (R² 0.08) — a less reliable trend.",
+      "15.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2630,7 +2630,7 @@
      ]
     },
     "fundamentals": {
-     "score": 36.8634984984985,
+     "score": 36.732372372372375,
      "confidence": 1,
      "reasons": [
       "Revenue +10.0% year on year.",
@@ -2638,7 +2638,7 @@
       "Net margin 9.8%.",
       "Return on equity 9.1%.",
       "Debt to equity 0.61×.",
-      "Price/earnings 39.0×."
+      "Price/earnings 39.3×."
      ]
     },
     "network": {
@@ -2657,7 +2657,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.2608884711979474,
+     "annualisedVol": 0.2610688809274399,
      "maxDrawdown": 0.40208575605321906,
      "worstDay": 0.10038929843452338,
      "reasons": [
@@ -2673,34 +2673,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.7112583573935964,
+   "deltaComposite": 0.8453870871751192,
    "isNew": false
   },
   {
    "id": "PG",
    "symbol": "PG",
    "name": "Procter & Gamble",
-   "price": 175.13,
+   "price": 176.49001,
    "currency": "USD",
-   "move1": 0.006841439576865671,
-   "move30": 0.03836120004743271,
+   "move1": 0.007765716896020125,
+   "move30": 0.05260338760660832,
    "rating": {
     "id": "PG",
     "symbol": "PG",
     "name": "Procter & Gamble",
     "kind": "equity",
     "stars": 4,
-    "composite": 70.82222313503226,
+    "composite": 71.47164532231291,
     "trend": {
-     "score": 79.31281933916789,
+     "score": 80.44687133298397,
      "confidence": 1,
      "reasons": [
-      "Price is 4.1% above its 50-day average.",
+      "Price is 4.6% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +20.2%.",
-      "Six-month return +17.9%.",
-      "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.72). That is about direction, not calmness; see risk.",
-      "1.1% below its 12-month high."
+      "Three-month return +20.7%.",
+      "Six-month return +18.4%.",
+      "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.74). That is about direction, not calmness; see risk.",
+      "0.3% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2711,7 +2711,7 @@
      ]
     },
     "fundamentals": {
-     "score": 58.08632882882883,
+     "score": 58.008806306306305,
      "confidence": 1,
      "reasons": [
       "Revenue +3.5% year on year.",
@@ -2719,7 +2719,7 @@
       "Net margin 18.2%.",
       "Return on equity 29.6%.",
       "Debt to equity 0.71×.",
-      "Price/earnings 25.2×."
+      "Price/earnings 25.3×."
      ]
     },
     "network": {
@@ -2738,7 +2738,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.18857269039908128,
+     "annualisedVol": 0.1886295022306327,
      "maxDrawdown": 0.18747428924598253,
      "worstDay": 0.03562216800278828,
      "reasons": [
@@ -2754,34 +2754,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.449255499079058,
+   "deltaComposite": 0.6494221872806492,
    "isNew": false
   },
   {
    "id": "KO",
    "symbol": "KO",
    "name": "Coca-Cola",
-   "price": 93.59,
+   "price": 94.07,
    "currency": "USD",
-   "move1": 0.003323327615780469,
-   "move30": -0.03425859044474244,
+   "move1": 0.005128753071909298,
+   "move30": -0.03587168186942713,
    "rating": {
     "id": "KO",
     "symbol": "KO",
     "name": "Coca-Cola",
     "kind": "equity",
     "stars": 4,
-    "composite": 68.81871522238458,
+    "composite": 68.75196174006074,
     "trend": {
-     "score": 69.53599183710743,
+     "score": 69.45212342062175,
      "confidence": 1,
      "reasons": [
-      "Price is 1.5% below its 50-day average.",
+      "Price is 1.0% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +6.2%.",
-      "Six-month return +16.4%.",
+      "Three-month return +7.1%.",
+      "Six-month return +13.8%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.75). That is about direction, not calmness; see risk.",
-      "5.9% below its 12-month high."
+      "5.4% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2792,7 +2792,7 @@
      ]
     },
     "fundamentals": {
-     "score": 67.7428003003003,
+     "score": 67.70171921921923,
      "confidence": 1,
      "reasons": [
       "Revenue +7.1% year on year.",
@@ -2800,7 +2800,7 @@
       "Net margin 28.6%.",
       "Return on equity 42.0%.",
       "Debt to equity 1.11×.",
-      "Price/earnings 27.4×."
+      "Price/earnings 27.5×."
      ]
     },
     "network": {
@@ -2819,7 +2819,7 @@
     },
     "risk": {
      "band": "low",
-     "annualisedVol": 0.1764474643462155,
+     "annualisedVol": 0.17636399252150609,
      "maxDrawdown": 0.09232895646164474,
      "worstDay": 0.039566650965614736,
      "reasons": [
@@ -2835,34 +2835,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.12737157121536313,
+   "deltaComposite": -0.06675348232384692,
    "isNew": false
   },
   {
    "id": "PEP",
    "symbol": "PEP",
    "name": "PepsiCo",
-   "price": 139.7,
+   "price": 141.92999,
    "currency": "USD",
-   "move1": 0.0035197899921131093,
-   "move30": -0.027226516259313605,
+   "move1": 0.015962705798139076,
+   "move30": -0.013964221203279115,
    "rating": {
     "id": "PEP",
     "symbol": "PEP",
     "name": "PepsiCo",
     "kind": "equity",
     "stars": 3,
-    "composite": 59.58170154276627,
+    "composite": 60.78260437035818,
     "trend": {
-     "score": 57.16776082953536,
+     "score": 59.18767395059697,
      "confidence": 1,
      "reasons": [
-      "Price is 0.8% above its 50-day average.",
+      "Price is 2.3% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +9.0%.",
-      "Six-month return +0.1%.",
+      "Three-month return +10.3%.",
+      "Six-month return +0.4%.",
       "The underlying direction over six months is down.",
-      "18.1% below its 12-month high."
+      "16.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2873,7 +2873,7 @@
      ]
     },
     "fundamentals": {
-     "score": 63.20261261261262,
+     "score": 63.175000000000004,
      "confidence": 1,
      "reasons": [
       "Revenue +6.4% year on year.",
@@ -2881,7 +2881,7 @@
       "Net margin 11.1%.",
       "Return on equity 50.6%.",
       "Debt to equity 2.33×.",
-      "Price/earnings 17.4×."
+      "Price/earnings 17.5×."
      ]
     },
     "network": {
@@ -2900,7 +2900,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.22011528922958398,
+     "annualisedVol": 0.22041090080917974,
      "maxDrawdown": 0.27426832809734725,
      "worstDay": 0.034579308413831944,
      "reasons": [
@@ -2916,34 +2916,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.021089890560738,
+   "deltaComposite": 1.2009028275919107,
    "isNew": false
   },
   {
    "id": "WMT",
    "symbol": "WMT",
    "name": "Walmart",
-   "price": 123.35,
+   "price": 124.71,
    "currency": "USD",
-   "move1": 0.003334960143159149,
-   "move30": -0.017522899243329393,
+   "move1": 0.011025537089582427,
+   "move30": -0.007639054666985001,
    "rating": {
     "id": "WMT",
     "symbol": "WMT",
     "name": "Walmart",
     "kind": "equity",
     "stars": 2,
-    "composite": 48.62967035871773,
+    "composite": 49.87671168326895,
     "trend": {
-     "score": 57.06111726452956,
+     "score": 59.13951947211491,
      "confidence": 1,
      "reasons": [
-      "Price is 0.8% below its 50-day average.",
+      "Price is 0.1% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +14.6%.",
-      "Six-month return +6.5%.",
-      "Rising overall, but the path is erratic (R² 0.45) — a less reliable trend.",
-      "8.1% below its 12-month high."
+      "Three-month return +15.5%.",
+      "Six-month return +7.8%.",
+      "Rising overall, but the path is erratic (R² 0.47) — a less reliable trend.",
+      "7.1% below its 12-month high."
      ]
     },
     "analyst": {
@@ -2962,7 +2962,7 @@
       "Net margin 2.8%.",
       "Return on equity 21.3%.",
       "Debt to equity 0.64×.",
-      "Price/earnings 46.5×."
+      "Price/earnings 46.8×."
      ]
     },
     "network": {
@@ -2981,7 +2981,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.24147532233910526,
+     "annualisedVol": 0.24159786068041525,
      "maxDrawdown": 0.23524590163934422,
      "worstDay": 0.09151356080489936,
      "reasons": [
@@ -2997,34 +2997,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.7675304522429585,
+   "deltaComposite": 1.247041324551219,
    "isNew": false
   },
   {
    "id": "HD",
    "symbol": "HD",
    "name": "Home Depot",
-   "price": 331.41,
+   "price": 332.39999,
    "currency": "USD",
-   "move1": 0.0029354799661058806,
-   "move30": -0.05581196581196579,
+   "move1": 0.002987206179656532,
+   "move30": -0.05382713273177531,
    "rating": {
     "id": "HD",
     "symbol": "HD",
     "name": "Home Depot",
     "kind": "equity",
     "stars": 3,
-    "composite": 52.97208093550489,
+    "composite": 53.02090879844034,
     "trend": {
-     "score": 61.22063539300866,
+     "score": 61.322315464868026,
      "confidence": 1,
      "reasons": [
-      "Price is 1.9% below its 50-day average.",
+      "Price is 1.8% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
       "Three-month return +13.4%.",
-      "Six-month return -3.9%.",
+      "Six-month return -4.7%.",
       "The underlying direction over six months is down.",
-      "15.3% below its 12-month high."
+      "15.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3035,7 +3035,7 @@
      ]
     },
     "fundamentals": {
-     "score": 40.59924924924925,
+     "score": 40.5687987987988,
      "confidence": 1,
      "reasons": [
       "Revenue +3.0% year on year.",
@@ -3043,7 +3043,7 @@
       "Net margin 8.4%.",
       "Return on equity 93.4%.",
       "Debt to equity 2.89×.",
-      "Price/earnings 23.0×."
+      "Price/earnings 23.1×."
      ]
     },
     "network": {
@@ -3062,7 +3062,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.2499571565762503,
+     "annualisedVol": 0.24986419252896336,
      "maxDrawdown": 0.33600211761366683,
      "worstDay": 0.06019045627514574,
      "reasons": [
@@ -3078,34 +3078,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.6073232288171653,
+   "deltaComposite": 0.04882786293544683,
    "isNew": false
   },
   {
    "id": "MCD",
    "symbol": "MCD",
    "name": "McDonald's",
-   "price": 284.84,
+   "price": 287.029999,
    "currency": "USD",
-   "move1": 0.0032756859568170427,
-   "move30": 0.009462345059278121,
+   "move1": 0.007688523381547574,
+   "move30": 0.044505128984902775,
    "rating": {
     "id": "MCD",
     "symbol": "MCD",
     "name": "McDonald's",
     "kind": "equity",
     "stars": 3,
-    "composite": 51.763377707226425,
+    "composite": 52.31329985356499,
     "trend": {
-     "score": 48.29552941194393,
+     "score": 49.23398824443015,
      "confidence": 1,
      "reasons": [
-      "Price is 5.2% above its 50-day average.",
+      "Price is 5.6% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +20.2%.",
-      "Six-month return +7.7%.",
+      "Three-month return +21.4%.",
+      "Six-month return +6.4%.",
       "Rising overall, but the path is erratic (R² 0.01) — a less reliable trend.",
-      "16.5% below its 12-month high."
+      "15.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3116,7 +3116,7 @@
      ]
     },
     "fundamentals": {
-     "score": 56.96515015015015,
+     "score": 56.932267267267264,
      "confidence": 1,
      "reasons": [
       "Revenue +5.8% year on year.",
@@ -3124,7 +3124,7 @@
       "Net margin 32.4%.",
       "Return on equity 95.1%.",
       "Debt to equity 40.64×.",
-      "Price/earnings 22.3×."
+      "Price/earnings 22.4×."
      ]
     },
     "network": {
@@ -3143,7 +3143,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.1902550906045958,
+     "annualisedVol": 0.1903569545266156,
      "maxDrawdown": 0.32305165849440953,
      "worstDay": 0.0480527242639216,
      "reasons": [
@@ -3159,34 +3159,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.060496138169725,
+   "deltaComposite": 0.5499221463385666,
    "isNew": false
   },
   {
    "id": "NKE",
    "symbol": "NKE",
    "name": "Nike",
-   "price": 33.0099983,
+   "price": 33.29,
    "currency": "USD",
-   "move1": 0.011955803188228087,
-   "move30": -0.14636673648823384,
+   "move1": 0.008482330033927843,
+   "move30": -0.13126304801670152,
    "rating": {
     "id": "NKE",
     "symbol": "NKE",
     "name": "Nike",
     "kind": "equity",
     "stars": 1,
-    "composite": 29.693406340782897,
+    "composite": 30.449519092240322,
     "trend": {
-     "score": 12.93609265005357,
+     "score": 14.252496785365498,
      "confidence": 1,
      "reasons": [
-      "Price is 9.0% below its 50-day average.",
+      "Price is 8.1% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -8.3%.",
-      "Six-month return -19.3%.",
+      "Three-month return -6.9%.",
+      "Six-month return -18.3%.",
       "The underlying direction over six months is down.",
-      "50.2% below its 12-month high."
+      "49.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3197,7 +3197,7 @@
      ]
     },
     "fundamentals": {
-     "score": 54.829376876876886,
+     "score": 54.74505255255256,
      "confidence": 1,
      "reasons": [
       "Revenue -1.2% year on year.",
@@ -3205,7 +3205,7 @@
       "Net margin 6.7%.",
       "Return on equity 21.2%.",
       "Debt to equity 0.52×.",
-      "Price/earnings 15.7×."
+      "Price/earnings 15.9×."
      ]
     },
     "network": {
@@ -3224,7 +3224,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.37534754381481916,
+     "annualisedVol": 0.3750966865025283,
      "maxDrawdown": 0.5993185259969712,
      "worstDay": 0.15505490344566453,
      "reasons": [
@@ -3240,32 +3240,32 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.1436147886953805,
+   "deltaComposite": 0.756112751457426,
    "isNew": false
   },
   {
    "id": "DIS",
    "symbol": "DIS",
    "name": "Walt Disney",
-   "price": 134.94,
+   "price": 136.27,
    "currency": "USD",
-   "move1": 0.02111244957339764,
-   "move30": 0.13195201744820073,
+   "move1": 0.009856232399584997,
+   "move30": 0.13890513999164233,
    "rating": {
     "id": "DIS",
     "symbol": "DIS",
     "name": "Walt Disney",
     "kind": "equity",
     "stars": 4,
-    "composite": 67.0654589878374,
+    "composite": 67.45293265567834,
     "trend": {
-     "score": 82.2085577725218,
+     "score": 82.99891178348793,
      "confidence": 1,
      "reasons": [
-      "Price is 11.3% above its 50-day average.",
+      "Price is 11.9% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +27.8%.",
-      "Six-month return +37.6%.",
+      "Three-month return +28.4%.",
+      "Six-month return +37.9%.",
       "Direction has been consistent — the six-month path tracks a rising line closely (R² 0.86). That is about direction, not calmness; see risk.",
       "Stretched further above its own 50-day average than it has been 96% of this year. Scored down: a run this extended has more room to snap back than to continue.",
       "Sitting at its 12-month high."
@@ -3279,7 +3279,7 @@
      ]
     },
     "fundamentals": {
-     "score": 44.35081081081082,
+     "score": 44.133963963963964,
      "confidence": 1,
      "reasons": [
       "Revenue +8.4% year on year.",
@@ -3287,7 +3287,7 @@
       "Net margin 9.7%.",
       "Return on equity 9.0%.",
       "Debt to equity 0.40×.",
-      "Price/earnings 22.8×."
+      "Price/earnings 23.3×."
      ]
     },
     "network": {
@@ -3306,7 +3306,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.2467012817089019,
+     "annualisedVol": 0.24658563477667408,
      "maxDrawdown": 0.25473753318704084,
      "worstDay": 0.07749678525503645,
      "reasons": [
@@ -3322,34 +3322,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -1.4512412049454326,
+   "deltaComposite": 0.3874736678409363,
    "isNew": false
   },
   {
    "id": "COST",
    "symbol": "COST",
    "name": "Costco Wholesale",
-   "price": 1046.56995,
+   "price": 1051.81006,
    "currency": "USD",
-   "move1": -0.0010785530723752546,
-   "move30": -0.018355994350122917,
+   "move1": 0.0050069371856127365,
+   "move30": -0.0329161467154232,
    "rating": {
     "id": "COST",
     "symbol": "COST",
     "name": "Costco Wholesale",
     "kind": "equity",
     "stars": 3,
-    "composite": 60.40025599369193,
+    "composite": 60.050262107069614,
     "trend": {
-     "score": 64.41801924874581,
+     "score": 63.83469610437529,
      "confidence": 1,
      "reasons": [
-      "Price is 0.4% below its 50-day average.",
+      "Price is 0.1% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +16.7%.",
-      "Six-month return +11.1%.",
-      "Rising overall, but the path is erratic (R² 0.56) — a less reliable trend.",
-      "6.0% below its 12-month high."
+      "Three-month return +14.0%.",
+      "Six-month return +10.4%.",
+      "Rising overall, but the path is erratic (R² 0.57) — a less reliable trend.",
+      "5.6% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3387,7 +3387,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.19409355029574585,
+     "annualisedVol": 0.19398276545741294,
      "maxDrawdown": 0.19572312429811467,
      "worstDay": 0.04213489240712176,
      "reasons": [
@@ -3403,34 +3403,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.5942358013727826,
+   "deltaComposite": -0.3499938866223147,
    "isNew": false
   },
   {
    "id": "XOM",
    "symbol": "XOM",
    "name": "ExxonMobil",
-   "price": 159.17999,
+   "price": 160.16,
    "currency": "USD",
-   "move1": 0.0032141551648074973,
-   "move30": -0.03216398127318054,
+   "move1": 0.006156615539427923,
+   "move30": -0.03928984228361576,
    "rating": {
     "id": "XOM",
     "symbol": "XOM",
     "name": "ExxonMobil",
     "kind": "equity",
     "stars": 3,
-    "composite": 57.75877716088931,
+    "composite": 58.22620001339926,
     "trend": {
-     "score": 45.41578976264335,
+     "score": 46.220713736045816,
      "confidence": 1,
      "reasons": [
-      "Price is 4.3% below its 50-day average.",
+      "Price is 3.5% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return -1.8%.",
-      "Six-month return +15.7%.",
-      "Rising overall, but the path is erratic (R² 0.27) — a less reliable trend.",
-      "15.0% below its 12-month high."
+      "Three-month return -0.3%.",
+      "Six-month return +17.3%.",
+      "Rising overall, but the path is erratic (R² 0.25) — a less reliable trend.",
+      "14.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3441,7 +3441,7 @@
      ]
     },
     "fundamentals": {
-     "score": 76.27325825825825,
+     "score": 76.23442942942943,
      "confidence": 1,
      "reasons": [
       "Revenue +19.5% year on year.",
@@ -3449,7 +3449,7 @@
       "Net margin 10.5%.",
       "Return on equity 15.6%.",
       "Debt to equity 0.13×.",
-      "Price/earnings 16.9×."
+      "Price/earnings 17.0×."
      ]
     },
     "network": {
@@ -3468,7 +3468,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.25195088432378027,
+     "annualisedVol": 0.25198245338412956,
      "maxDrawdown": 0.2169292389853138,
      "worstDay": 0.052605457979815085,
      "reasons": [
@@ -3484,34 +3484,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.4342824324897947,
+   "deltaComposite": 0.467422852509948,
    "isNew": false
   },
   {
    "id": "CVX",
    "symbol": "CVX",
    "name": "Chevron",
-   "price": 208.5,
+   "price": 209.73,
    "currency": "USD",
-   "move1": 0.0010082577660117664,
-   "move30": -0.012877568412082208,
+   "move1": 0.005899280575539567,
+   "move30": -0.01664478619654919,
    "rating": {
     "id": "CVX",
     "symbol": "CVX",
     "name": "Chevron",
     "kind": "equity",
     "stars": 4,
-    "composite": 65.45043524810728,
+    "composite": 65.91590342608612,
     "trend": {
-     "score": 57.34111580390254,
+     "score": 58.121490695128514,
      "confidence": 1,
      "reasons": [
-      "Price is 2.8% below its 50-day average.",
+      "Price is 2.2% below its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +1.4%.",
-      "Six-month return +21.1%.",
-      "Rising overall, but the path is erratic (R² 0.47) — a less reliable trend.",
-      "11.5% below its 12-month high."
+      "Three-month return +2.6%.",
+      "Six-month return +22.6%.",
+      "Rising overall, but the path is erratic (R² 0.45) — a less reliable trend.",
+      "11.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3522,7 +3522,7 @@
      ]
     },
     "fundamentals": {
-     "score": 77.61441441441441,
+     "score": 77.60752252252252,
      "confidence": 1,
      "reasons": [
       "Revenue +20.8% year on year.",
@@ -3549,7 +3549,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.23439518641861673,
+     "annualisedVol": 0.2343373344434306,
      "maxDrawdown": 0.21529714493474528,
      "worstDay": 0.05526467007554581,
      "reasons": [
@@ -3565,34 +3565,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -0.414360655968423,
+   "deltaComposite": 0.4654681779788348,
    "isNew": false
   },
   {
    "id": "CAT",
    "symbol": "CAT",
    "name": "Caterpillar",
-   "price": 586.40002,
+   "price": 588.78003,
    "currency": "USD",
-   "move1": 0.021033587180777413,
-   "move30": 0.003130523237071303,
+   "move1": 0.004058679943428345,
+   "move30": -0.02132604214235212,
    "rating": {
     "id": "CAT",
     "symbol": "CAT",
     "name": "Caterpillar",
     "kind": "equity",
     "stars": 1,
-    "composite": 33.57725293852907,
+    "composite": 33.94905500290006,
     "trend": {
-     "score": 7.462939081732633,
+     "score": 8.22290948931791,
      "confidence": 1,
      "reasons": [
-      "Price is 3.0% below its 50-day average.",
+      "Price is 2.1% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -27.2%.",
-      "Six-month return -44.5%.",
+      "Three-month return -28.3%.",
+      "Six-month return -41.0%.",
       "The underlying direction over six months is down.",
-      "44.9% below its 12-month high."
+      "44.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3603,7 +3603,7 @@
      ]
     },
     "fundamentals": {
-     "score": 72.74872372372373,
+     "score": 72.53827327327328,
      "confidence": 1,
      "reasons": [
       "Revenue +20.3% year on year.",
@@ -3611,7 +3611,7 @@
       "Net margin 15.2%.",
       "Return on equity 58.5%.",
       "Debt to equity 2.10×.",
-      "Price/earnings 22.2×."
+      "Price/earnings 22.7×."
      ]
     },
     "network": {
@@ -3630,7 +3630,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.3881116942605348,
+     "annualisedVol": 0.388082500485488,
      "maxDrawdown": 0.5206592164398682,
      "worstDay": 0.09250328015924192,
      "reasons": [
@@ -3646,34 +3646,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.3391094601865987,
+   "deltaComposite": 0.37180206437098917,
    "isNew": false
   },
   {
    "id": "BA",
    "symbol": "BA",
    "name": "Boeing",
-   "price": 161.19,
+   "price": 162.22,
    "currency": "USD",
-   "move1": 0.0010557446017700478,
-   "move30": -0.07030799400161492,
+   "move1": 0.006389974564178891,
+   "move30": -0.0705854858820606,
    "rating": {
     "id": "BA",
     "symbol": "BA",
     "name": "Boeing",
     "kind": "equity",
     "stars": 1,
-    "composite": 27.188761051708052,
+    "composite": 27.72870775716431,
     "trend": {
-     "score": 7.453736887981893,
+     "score": 8.359990406084664,
      "confidence": 1,
      "reasons": [
-      "Price is 5.1% below its 50-day average.",
+      "Price is 4.3% below its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
       "Three-month return -18.1%.",
-      "Six-month return -26.1%.",
+      "Six-month return -25.3%.",
       "The underlying direction over six months is down.",
-      "36.1% below its 12-month high."
+      "35.7% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3684,7 +3684,7 @@
      ]
     },
     "fundamentals": {
-     "score": 56.7912972972973,
+     "score": 56.78178378378378,
      "confidence": 0.8333333333333334,
      "reasons": [
       "Revenue +17.5% year on year.",
@@ -3710,7 +3710,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.33109676000101906,
+     "annualisedVol": 0.33112249588588677,
      "maxDrawdown": 0.4044417768963624,
      "worstDay": 0.10689825288088783,
      "reasons": [
@@ -3726,35 +3726,35 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.6412080077350701,
+   "deltaComposite": 0.5399467054562592,
    "isNew": false
   },
   {
    "id": "GE",
    "symbol": "GE",
    "name": "General Electric",
-   "price": 356.070007,
+   "price": 360.12,
    "currency": "USD",
-   "move1": 0.023454361760225195,
-   "move30": 0.05374214139859701,
+   "move1": 0.011374148118013183,
+   "move30": 0.05067833698030633,
    "rating": {
     "id": "GE",
     "symbol": "GE",
     "name": "General Electric",
     "kind": "equity",
     "stars": 3,
-    "composite": 58.483343071209255,
+    "composite": 56.86455031537118,
     "trend": {
-     "score": 53.81284906262603,
+     "score": 51.39308936445747,
      "confidence": 1,
      "reasons": [
-      "Price is 10.0% above its 50-day average.",
+      "Price is 10.9% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +11.3%.",
-      "Six-month return -4.1%.",
+      "Three-month return +10.1%.",
+      "Six-month return -2.4%.",
       "The underlying direction over six months is down.",
-      "Stretched further above its own 50-day average than it has been 93% of this year. Scored down: a run this extended has more room to snap back than to continue.",
-      "6.6% below its 12-month high."
+      "Stretched further above its own 50-day average than it has been 95% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "5.5% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3765,7 +3765,7 @@
      ]
     },
     "fundamentals": {
-     "score": 65.4890840840841,
+     "score": 65.07174174174175,
      "confidence": 1,
      "reasons": [
       "Revenue +19.6% year on year.",
@@ -3773,7 +3773,7 @@
       "Net margin 17.3%.",
       "Return on equity 50.6%.",
       "Debt to equity 1.10×.",
-      "Price/earnings 39.5×."
+      "Price/earnings 40.4×."
      ]
     },
     "network": {
@@ -3792,7 +3792,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.31655701494237765,
+     "annualisedVol": 0.3165655343414883,
      "maxDrawdown": 0.25072134200723994,
      "worstDay": 0.07378335949764525,
      "reasons": [
@@ -3808,34 +3808,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": -1.5658469330698495,
+   "deltaComposite": -1.6187927558380721,
    "isNew": false
   },
   {
    "id": "HON",
    "symbol": "HON",
    "name": "Honeywell",
-   "price": 231.82001,
+   "price": 234.48,
    "currency": "USD",
-   "move1": 0.01182842302823972,
-   "move30": 0.015774296731224213,
+   "move1": 0.01147437617658631,
+   "move30": 0.030047443331576273,
    "rating": {
     "id": "HON",
     "symbol": "HON",
     "name": "Honeywell",
     "kind": "equity",
     "stars": 4,
-    "composite": 67.40600885019002,
+    "composite": 68.34142849636838,
     "trend": {
-     "score": 61.46419893450089,
+     "score": 63.01662507152488,
      "confidence": 1,
      "reasons": [
-      "Price is 3.9% above its 50-day average.",
+      "Price is 4.8% above its 50-day average.",
       "The 50-day average sits above the 200-day — a long-term uptrend.",
-      "Three-month return +9.5%.",
-      "Six-month return -4.4%.",
+      "Three-month return +10.3%.",
+      "Six-month return -3.7%.",
       "The underlying direction over six months is down.",
-      "6.8% below its 12-month high."
+      "5.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3846,7 +3846,7 @@
      ]
     },
     "fundamentals": {
-     "score": 76.31872372372372,
+     "score": 76.32863363363363,
      "confidence": 1,
      "reasons": [
       "Revenue +4.2% year on year.",
@@ -3873,7 +3873,7 @@
     },
     "risk": {
      "band": "moderate",
-     "annualisedVol": 0.260896484172912,
+     "annualisedVol": 0.26098004468068875,
      "maxDrawdown": 0.190562289101744,
      "worstDay": 0.06460833964490009,
      "reasons": [
@@ -3889,34 +3889,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.26721211172628045,
+   "deltaComposite": 0.9354196461783602,
    "isNew": false
   },
   {
    "id": "NFLX",
    "symbol": "NFLX",
    "name": "Netflix",
-   "price": 64.75,
+   "price": 65.59,
    "currency": "USD",
-   "move1": 0.024525316455696222,
-   "move30": 0.02355358836547583,
+   "move1": 0.012972972972973063,
+   "move30": 0.01626898047722336,
    "rating": {
     "id": "NFLX",
     "symbol": "NFLX",
     "name": "Netflix",
     "kind": "equity",
     "stars": 3,
-    "composite": 51.35726582624438,
+    "composite": 52.14678597163161,
     "trend": {
-     "score": 27.5510986993963,
+     "score": 28.99639503780445,
      "confidence": 1,
      "reasons": [
-      "Price is 3.6% above its 50-day average.",
+      "Price is 5.1% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -9.7%.",
-      "Six-month return -8.7%.",
+      "Three-month return -7.8%.",
+      "Six-month return -11.1%.",
       "The underlying direction over six months is down.",
-      "39.9% below its 12-month high."
+      "39.2% below its 12-month high."
      ]
     },
     "analyst": {
@@ -3927,7 +3927,7 @@
      ]
     },
     "fundamentals": {
-     "score": 87.06651651651651,
+     "score": 86.87237237237237,
      "confidence": 1,
      "reasons": [
       "Revenue +14.6% year on year.",
@@ -3935,7 +3935,7 @@
       "Net margin 29.7%.",
       "Return on equity 50.4%.",
       "Debt to equity 0.52×.",
-      "Price/earnings 17.6×."
+      "Price/earnings 18.0×."
      ]
     },
     "network": {
@@ -3954,7 +3954,7 @@
     },
     "risk": {
      "band": "very-high",
-     "annualisedVol": 0.3370030979761012,
+     "annualisedVol": 0.33719718807801485,
      "maxDrawdown": 0.5763667139386552,
      "worstDay": 0.10068071051677607,
      "reasons": [
@@ -3970,35 +3970,35 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 2.1070510770911426,
+   "deltaComposite": 0.7895201453872289,
    "isNew": false
   },
   {
    "id": "CMCSA",
    "symbol": "CMCSA",
    "name": "Comcast",
-   "price": 27.1,
+   "price": 27.36,
    "currency": "USD",
-   "move1": 0.006312662458225038,
-   "move30": 0.09494949494949512,
+   "move1": 0.00959409594095928,
+   "move30": 0.09352517985611519,
    "rating": {
     "id": "CMCSA",
     "symbol": "CMCSA",
     "name": "Comcast",
     "kind": "equity",
     "stars": 2,
-    "composite": 48.31130724684052,
+    "composite": 47.005938920410756,
     "trend": {
-     "score": 50.60554210809755,
+     "score": 48.44593423672063,
      "confidence": 1,
      "reasons": [
-      "Price is 10.2% above its 50-day average.",
+      "Price is 10.7% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +22.5%.",
-      "Six-month return +19.4%.",
+      "Three-month return +24.9%.",
+      "Six-month return +18.1%.",
       "Rising overall, but the path is erratic (R² 0.02) — a less reliable trend.",
-      "Stretched further above its own 50-day average than it has been 92% of this year. Scored down: a run this extended has more room to snap back than to continue.",
-      "16.6% below its 12-month high."
+      "Stretched further above its own 50-day average than it has been 94% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "15.8% below its 12-month high."
      ]
     },
     "analyst": {
@@ -4009,7 +4009,7 @@
      ]
     },
     "fundamentals": {
-     "score": 44.869954954954956,
+     "score": 44.84594594594594,
      "confidence": 1,
      "reasons": [
       "Revenue -0.3% year on year.",
@@ -4036,7 +4036,7 @@
     },
     "risk": {
      "band": "high",
-     "annualisedVol": 0.30686680914972553,
+     "annualisedVol": 0.30696699458971827,
      "maxDrawdown": 0.3932227207135466,
      "worstDay": 0.1289506953223768,
      "reasons": [
@@ -4052,34 +4052,34 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 1.1720326795916023,
+   "deltaComposite": -1.3053683264297646,
    "isNew": false
   },
   {
    "id": "T",
    "symbol": "T",
    "name": "AT&T",
-   "price": 24.18,
+   "price": 24.44,
    "currency": "USD",
-   "move1": 0.009603340292275497,
-   "move30": 0.10209662716499546,
+   "move1": 0.010752688172043001,
+   "move30": 0.09793351302785269,
    "rating": {
     "id": "T",
     "symbol": "T",
     "name": "AT&T",
     "kind": "equity",
-    "stars": 2,
-    "composite": 49.82629393509751,
+    "stars": 3,
+    "composite": 50.68440007270282,
     "trend": {
-     "score": 54.62633573767503,
+     "score": 56.09194806911931,
      "confidence": 1,
      "reasons": [
-      "Price is 7.9% above its 50-day average.",
+      "Price is 8.9% above its 50-day average.",
       "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return -5.0%.",
-      "Six-month return +7.9%.",
+      "Three-month return -3.7%.",
+      "Six-month return +7.6%.",
       "The underlying direction over six months is down.",
-      "16.9% below its 12-month high."
+      "16.0% below its 12-month high."
      ]
     },
     "analyst": {
@@ -4090,7 +4090,7 @@
      ]
     },
     "fundamentals": {
-     "score": 42.62623123123123,
+     "score": 42.573078078078076,
      "confidence": 1,
      "reasons": [
       "Revenue +3.5% year on year.",
@@ -4098,87 +4098,6 @@
       "Net margin 10.2%.",
       "Return on equity 12.0%.",
       "Debt to equity 1.50×.",
-      "Price/earnings 12.3×."
-     ]
-    },
-    "network": {
-     "score": null,
-     "confidence": 0,
-     "reasons": [
-      "Network activity applies to crypto only."
-     ]
-    },
-    "flows": {
-     "score": null,
-     "confidence": 0,
-     "reasons": [
-      "Institutional flow tracking applies to crypto only."
-     ]
-    },
-    "risk": {
-     "band": "high",
-     "annualisedVol": 0.26155861605341746,
-     "maxDrawdown": 0.30857528696826475,
-     "worstDay": 0.10816244471250502,
-     "reasons": [
-      "Annualised volatility 26%.",
-      "Fell 31% from a peak at its worst point in this window.",
-      "Worst single day -10.8%."
-     ]
-    },
-    "caveats": [
-     "Scored without analyst forecasts — not counted against it, but the picture is partial."
-    ],
-    "missing": [
-     "analyst forecasts"
-    ]
-   },
-   "deltaComposite": 0.7218404957923852,
-   "isNew": false
-  },
-  {
-   "id": "VZ",
-   "symbol": "VZ",
-   "name": "Verizon",
-   "price": 50.86,
-   "currency": "USD",
-   "move1": 0.008926800238048038,
-   "move30": 0.09825091772835237,
-   "rating": {
-    "id": "VZ",
-    "symbol": "VZ",
-    "name": "Verizon",
-    "kind": "equity",
-    "stars": 2,
-    "composite": 46.47076707166491,
-    "trend": {
-     "score": 47.772159333655736,
-     "confidence": 1,
-     "reasons": [
-      "Price is 9.3% above its 50-day average.",
-      "The 50-day average sits below the 200-day — a long-term downtrend.",
-      "Three-month return +7.5%.",
-      "Six-month return +10.4%.",
-      "Rising overall, but the path is erratic (R² 0.08) — a less reliable trend.",
-      "1.1% below its 12-month high."
-     ]
-    },
-    "analyst": {
-     "score": null,
-     "confidence": 0,
-     "reasons": [
-      "No analyst coverage available."
-     ]
-    },
-    "fundamentals": {
-     "score": 44.518678678678675,
-     "confidence": 1,
-     "reasons": [
-      "Revenue +1.4% year on year.",
-      "Earnings per share -16.4% year on year.",
-      "Net margin 11.8%.",
-      "Return on equity 15.7%.",
-      "Debt to equity 1.57×.",
       "Price/earnings 12.4×."
      ]
     },
@@ -4197,8 +4116,90 @@
      ]
     },
     "risk": {
+     "band": "high",
+     "annualisedVol": 0.26164119018686927,
+     "maxDrawdown": 0.30857528696826475,
+     "worstDay": 0.10816244471250502,
+     "reasons": [
+      "Annualised volatility 26%.",
+      "Fell 31% from a peak at its worst point in this window.",
+      "Worst single day -10.8%."
+     ]
+    },
+    "caveats": [
+     "Scored without analyst forecasts — not counted against it, but the picture is partial."
+    ],
+    "missing": [
+     "analyst forecasts"
+    ]
+   },
+   "deltaComposite": 0.8581061376053114,
+   "isNew": false
+  },
+  {
+   "id": "VZ",
+   "symbol": "VZ",
+   "name": "Verizon",
+   "price": 51.29,
+   "currency": "USD",
+   "move1": 0.008454581203303224,
+   "move30": 0.10064377682403425,
+   "rating": {
+    "id": "VZ",
+    "symbol": "VZ",
+    "name": "Verizon",
+    "kind": "equity",
+    "stars": 2,
+    "composite": 46.45403650011587,
+    "trend": {
+     "score": 47.77790868137429,
+     "confidence": 1,
+     "reasons": [
+      "Price is 9.9% above its 50-day average.",
+      "The 50-day average sits below the 200-day — a long-term downtrend.",
+      "Three-month return +8.9%.",
+      "Six-month return +10.2%.",
+      "Rising overall, but the path is erratic (R² 0.09) — a less reliable trend.",
+      "Stretched further above its own 50-day average than it has been 91% of this year. Scored down: a run this extended has more room to snap back than to continue.",
+      "0.3% below its 12-month high."
+     ]
+    },
+    "analyst": {
+     "score": null,
+     "confidence": 0,
+     "reasons": [
+      "No analyst coverage available."
+     ]
+    },
+    "fundamentals": {
+     "score": 44.468228228228234,
+     "confidence": 1,
+     "reasons": [
+      "Revenue +1.4% year on year.",
+      "Earnings per share -16.4% year on year.",
+      "Net margin 11.8%.",
+      "Return on equity 15.7%.",
+      "Debt to equity 1.57×.",
+      "Price/earnings 12.5×."
+     ]
+    },
+    "network": {
+     "score": null,
+     "confidence": 0,
+     "reasons": [
+      "Network activity applies to crypto only."
+     ]
+    },
+    "flows": {
+     "score": null,
+     "confidence": 0,
+     "reasons": [
+      "Institutional flow tracking applies to crypto only."
+     ]
+    },
+    "risk": {
      "band": "moderate",
-     "annualisedVol": 0.24683922063587335,
+     "annualisedVol": 0.24690102333355043,
      "maxDrawdown": 0.19047619047619058,
      "worstDay": 0.1014023732470335,
      "reasons": [
@@ -4214,7 +4215,7 @@
      "analyst forecasts"
     ]
    },
-   "deltaComposite": 0.28287347144617314,
+   "deltaComposite": -0.016730571549040008,
    "isNew": false
   }
  ]
